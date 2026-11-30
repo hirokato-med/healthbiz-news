@@ -20,6 +20,9 @@ const root = new URL('../', import.meta.url);
 const file = new URL('data/monthly-earnings.json', root);
 const Order = ['製薬・OTC', 'バイオ・創薬', '医療機器', '診断・検査', '医療DX', '調剤・ドラッグストア', '医薬品卸', '医療・介護サービス', 'フィットネス・ウェルネス', 'その他'];
 
+// 記事側の領域名のゆれを表の10領域にそろえる
+const Alias = { '製薬': '製薬・OTC', '医療IT・デジタルヘルス': '医療DX', 'ヘルスケアその他': 'その他' };
+
 const todayJST = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 const lastMonth = () => {
   const [y, m] = todayJST().split('-').map(Number);
@@ -35,7 +38,7 @@ function itemOf(a, notes, highlights) {
   const rev = row(/売上/) ?? a.earnings.rows[0];
   const prof = row(/コア営業利益/) ?? row(/営業利益/) ?? row(/税引前|経常/) ?? a.earnings.rows[1];
   return {
-    company: a.source_name,
+    company: a.company?.name ?? a.source_name,
     period: a.earnings.period,
     revenue: rev?.value ?? '—',
     revenue_change: rev?.change ?? null,
@@ -46,7 +49,7 @@ function itemOf(a, notes, highlights) {
     highlight: highlights?.includes(a.id) ?? false,
     article_id: a.id,
     ir_url: a.ir_url ?? null,
-    segment: a.earnings.segment ?? 'その他',
+    segment: Alias[a.earnings.segment] ?? a.earnings.segment ?? 'その他',
   };
 }
 
@@ -56,7 +59,15 @@ function group(items) {
     const seg = it.segment ?? 'その他';
     if (!by.has(seg)) by.set(seg, []);
     const { segment, ...rest } = it;
-    by.get(seg).push(rest);
+    // 同じ会社が決算と業績予想の修正で2回出るときは1行にする（決算短信の行を残し、予想修正の行は落とす）
+    const list = by.get(seg);
+    const same = list.findIndex((x) => x.company === rest.company);
+    if (same >= 0) {
+      const forecast = (x) => /予想/.test(x.period) && !/）・通期予想の修正/.test(x.period);
+      if (forecast(rest)) continue;
+      if (forecast(list[same])) { list[same] = rest; continue; }
+    }
+    list.push(rest);
   }
   return [...by.entries()]
     .sort((a, b) => (Order.indexOf(a[0]) + 99 * (Order.indexOf(a[0]) < 0)) - (Order.indexOf(b[0]) + 99 * (Order.indexOf(b[0]) < 0)))

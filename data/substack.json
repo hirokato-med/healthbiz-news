@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-29T12:26:40.220Z",
+  "updated_at": "2026-11-30T02:27:20.544Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1130vol189122",
+      "title": "11月30日（月）vol.189：今週の注目、12月2日は調剤の外部委託と医師国家試験の見直し、病院の業務効率化の議論も",
+      "url": "https://hiroakikato.substack.com/p/1130vol189122",
+      "published_date": "2026-11-30",
+      "excerpt": "月曜日です。今日は「今週の注目」の話をしていきます！！\n自分がやっている「Healthcare Business News」では、毎週、次の週の決算、国の会議、学会やイベントをまとめた「来週の注目」を出しています。\n今週は上場しているヘルスケア企業の決算の予定が見当たらないので、国の会議とイベントをできるだけ全部紹介していきます。\nそれでは、今日のニュースです！！\n◆来週の注目｜調剤の外部委託の議論と、健康経営の展示会へ（Healthcare Business News、2026年11月29日）\nhttps://hirokato-med.github.io/healthbiz-news/art…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!tYz0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80db2548-f882-41e3-8f48-65d33526b0be_1405x667.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1129vol188hone-health365320function",
       "title": "11月29日（日）vol.188：Hone Health、365億円を調達、うち320億円はFunction Healthと同じ「株を渡さない資金」",

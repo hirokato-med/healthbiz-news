@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-11-28T02:27:50.409Z",
+  "updated_at": "2026-11-30T02:27:19.864Z",
   "articles": [
+    {
+      "id": "59ffb0fb-8e51-417c-b100-fd731684c2de",
+      "created_at": "2026-11-30T02:27:19.864Z",
+      "published_date": "2026-11-30",
+      "category": "dx",
+      "featured": true,
+      "title": "病院向けAI基幹システム「Apollo AI」のAlbatrus、AIエージェントが病床管理を支える「ベッドコントロールAI」を正式発売。3病院の実証で退院調整の情報収集を1患者約15分から約3分に、会議を約40分から約15分に",
+      "source_name": "Albatrus",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000016.000169742.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/169742/16/169742-16-d8a48623990899420870f154b1923c72-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "三重県津市のAlbatrusは11月30日、国立大学病院を含む25病院が導入する病院向け生成AI基幹システム「Apollo AI」のオプションとして「ベッドコントロールAI」の販売を始めた。",
+        "電子カルテや多職種の記録から退院支援の進み具合をAIが自動で拾い、入院日数や医療処置の状況から患者ごとにスコアを付けて転院候補と次の対応を提案する。病棟ごとの稼働率と7日先までの空床見込みも一つの画面で示す。",
+        "350床規模の急性期病院など3病院の実証では、退院調整の情報収集が1患者約15分から約3分に、ベッドコントロール会議が約40分から約15分に短くなり、見落としていた転院候補を1日平均6名抽出した。"
+      ],
+      "comment": "病院の入院収益を左右するベッドコントロールを、AIエージェントが支える仕組みが正式に出ました。自分が注目したのは、「二重入力を求めず、既存の記録から退院支援の進み具合を拾い、優先すべき転院候補を示す」ところです。DPCの入院期間内に退院を進めつつ空床を減らすのは、病床管理の担当者や師長の経験に頼ってきた業務なので、ここをデータで支えることは病院経営に直接効くと思います。",
+      "company": {
+        "name": "Albatrus",
+        "profile": "2024年1月設立。三重県津市。未上場。病院向けの生成AI基幹システム「Apollo AI」を開発・提供する。",
+        "url": "https://www.albatrus.co/apollo-ai",
+        "ceo": {
+          "name": "星野仙太",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-11-30T02:27:19.864Z"
+    },
+    {
+      "id": "54519d74-dc83-4a40-b597-66d4f8e6fcc7",
+      "created_at": "2026-11-30T02:27:19.864Z",
+      "published_date": "2026-11-30",
+      "category": "digital",
+      "featured": false,
+      "title": "KDDIのヘルスケアアプリ「auウェルネス」、会員200万人を突破。歩数や体重の記録から提携医療機関のオンライン診療、調剤薬局のオンライン服薬指導、薬の配送までスマホ1つで",
+      "source_name": "KDDI",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000213.000097141.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/97141/213/97141-213-9255f9480d28ee313dc871a696e0ed66-915x522.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "KDDIのトータルヘルスケアアプリ「auウェルネス」の会員が、2026年11月13日に200万人を突破した。",
+        "歩数・体重・血圧・睡眠などの記録や目標管理に加え、提携医療機関のオンライン診療の予約・問診・診察・決済、提携調剤薬局のオンライン服薬指導、希望すれば薬の自宅配送まで使える。",
+        "記念施策として、Pontaポイントが当たるキャンペーンと、オンライン診療のコラムとクイズで得られるアプリ内コインを20倍にする施策を行う。"
+      ],
+      "comment": "通信大手のヘルスケアアプリが、会員200万人を超えました。自分が注目したのは、「記念施策で、オンライン診療のコラムとクイズのコインを20倍にしている」ところです。歩数などの記録で集めた会員を、オンライン診療と服薬指導の利用につなげる導線をはっきり意識していて、日常の健康管理アプリが受診の入り口になれるかを示す例になると思います。",
+      "company": {
+        "name": "KDDI",
+        "listed": "東証プライム",
+        "profile": "東京都港区。通信大手で、ヘルスケアアプリ「auウェルネス」やオンライン診療を展開する。",
+        "url": "https://www.kddi.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-11-30T02:27:19.864Z"
+    },
+    {
+      "id": "6f13de0d-5e3a-46df-90cd-f724d9743494",
+      "created_at": "2026-11-30T02:27:19.864Z",
+      "published_date": "2026-11-30",
+      "category": "dx",
+      "featured": false,
+      "title": "大阪の薬局「MANY」を運営するきざしメディカル、薬剤師3人が訪日外国人向けの多言語問診AI「MedLink」を自ら開発。13言語で問診し母国の薬と日本の薬の成分を照合、12月16日から2店舗で運用",
+      "source_name": "きざしメディカル",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000002.000195221.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/195221/2/195221-2-02c986f18bd80043ad2c0df35edb5ce6-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "大阪市北区で薬局「MANY」を運営するきざしメディカルは、社内の薬剤師3人で開発した薬剤師専用の多言語問診AI「MedLink」を、12月16日から2店舗で運用する。",
+        "訪日外国人が母国語（13言語）で症状や普段の薬を入力すると、母国の薬との成分照合、アレルギー・併用薬の確認、説明書の印刷までを支える。提示する薬を選び説明を承認するのは薬剤師で、AIは診断しない。",
+        "同社には半年で20か国の人が来局し、51人のうち約8割は英語が母国語でない国の人だった。12月16日から無料デモを始め、2027年2月1日に他の薬局への提供を始める予定。"
+      ],
+      "comment": "薬局の薬剤師が、訪日外国人の相談に使う多言語のAIを自分たちで作りました。自分が注目したのは、「翻訳ではなく、母国の薬が日本のどの薬にあたるかの成分照合と、併用薬の確認まで含めた」ところです。国ごとに薬の名前も市販の可否も違うので、言葉を訳すだけでは安全に薬を出せず、インバウンドの多い地域の薬局にとって現実的な課題への答えになり得ると思います。",
+      "company": {
+        "name": "きざしメディカル",
+        "profile": "2026年9月設立。大阪市北区。資本金500万円。未上場。薬局「MANY」を運営する。",
+        "url": "https://www.kizashimedical.com/",
+        "ceo": {
+          "name": "山下真希斗",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-11-30T02:27:19.864Z"
+    },
+    {
+      "id": "6edd8243-06d2-4898-8c44-f505e968f7bd",
+      "created_at": "2026-11-30T02:27:19.864Z",
+      "published_date": "2026-11-30",
+      "category": "global",
+      "featured": false,
+      "title": "【米国】放射線科のAIレポート作成のRADPAIR、富士フイルムの米国法人と提携し、エージェント型AIの「RADPAIR Genesis」を医用画像管理システム「Synapse PACS」に組み込む。RSNA 2026で実演",
+      "source_name": "RADPAIR",
+      "source_url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS2044023/11292026-RADPAIR-FUJIFILM-PR-1.jpg?id=OA3103936&p=facebook",
+      "summary": [
+        "米国のRADPAIRは11月29日、FUJIFILM Healthcare Americasと提携し、エージェント型AIのレポート作成基盤「RADPAIR Genesis」を富士フイルムの「Synapse Enterprise PACS」に直接組み込むと発表した。",
+        "放射線科医は画像を読む同じ画面の中で、音声によるリアルタイムのレポート作成・編集・確定ができる。今後は医師ごとのレポートの好みを症例をまたいで覚える機能も加える。",
+        "富士フイルムはSynapse PACSの次期版7.6の一部として、11月29日〜12月2日のRSNA 2026で組み込んだ流れを実演する。"
+      ],
+      "comment": "富士フイルムの米国法人が、画像管理システムにAIのレポート作成をそのまま組み込みます。自分が注目したのは、「放射線科医が画像を読む画面から離れずに、音声でレポートを作って確定できる」ところです。画像AIは別の画面やソフトになると使われにくいので、PACSを持つ大手がスタートアップのAIを取り込む形は、日本の画像診断の現場にも広がる可能性があると思います。",
+      "quote": {
+        "text": "It's an honor to work with Fujifilm. Their global PACS footprint helps us bring best-of-breed technology to more radiologists and bring the joy back to reporting.",
+        "source": "RADPAIR（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html"
+      },
+      "status": "published",
+      "updated_at": "2026-11-30T02:27:19.864Z"
+    },
     {
       "id": "00081bdc-3c77-4d10-bfa8-c46dd9ae3c59",
       "created_at": "2026-11-28T02:27:50.409Z",

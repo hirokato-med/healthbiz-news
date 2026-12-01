@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-30T13:33:38.864Z",
+  "updated_at": "2026-12-01T02:27:36.656Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/121vol190denatob1900",
+      "title": "12月1日（火）vol.190：日本生命、DeNA子会社のデータホライゾンにTOB、自治体の健診とレセプト約1900万人分のデータを持つ会社を完全子会社に",
+      "url": "https://hiroakikato.substack.com/p/121vol190denatob1900",
+      "published_date": "2026-12-01",
+      "excerpt": "12月になりましたね！今月も頑張っていきましょう！！！\n今日は「生命保険会社が健康データの会社を買う」話をしていきます！！\n11月30日に、日本生命がデータホライゾンを買収すると発表しました！\nデータホライゾンは、自治体の健診やレセプトのデータを分析している会社で、今はDeNAの子会社です。\n実は10月17日のメルマガで、保険者がデータを分析して病気の予防に使う「データヘルス計画」のことを書きました。\n今回は、そのデータヘルスを支えている会社が、生命保険会社のグループに入ります。\nそれでは、今日のニュースです！！\n◆日本生命保険相互会社による株式会社データホライゾン（証券コード：3628）の株…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!B7Qy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbbbd8fb-aab0-48fc-af47-007083fe3850_642x507.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1130vol189122",
       "title": "11月30日（月）vol.189：今週の注目、12月2日は調剤の外部委託と医師国家試験の見直し、病院の業務効率化の議論も",

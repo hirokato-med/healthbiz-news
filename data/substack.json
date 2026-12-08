@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-07T12:26:02.483Z",
+  "updated_at": "2026-12-08T02:26:25.939Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/128vol197openevidencecedars-sinai60",
+      "title": "12月8日（火）vol.197：OpenEvidence、電子カルテとつなぐ病院向けの版を全米の医療機関に無料で提供、Cedars-Sinaiでは質問の60%超がカルテの情報を使った答えに",
+      "url": "https://hiroakikato.substack.com/p/128vol197openevidencecedars-sinai60",
+      "published_date": "2026-12-08",
+      "excerpt": "火曜日です。今日はOpenEvidenceの話をしていきます！！\n11月17日のメルマガで、AppleがOpenEvidenceと組んで健康のAIの研究を始めたと書きました。\n今回、OpenEvidenceは12月3日に、電子カルテとつなぐ病院向けの版を全米の医療機関に無料で出しました！\nそれでは、今日のニュースです！！\n◆OpenEvidence Expands Enterprise Deployment and EHR Integration to Every U.S. Health System and Practice（OpenEvidence、2026年12月3日）\nhttps://…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!s2FA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9bd903c-ee02-400f-a498-a4650c528bba_896x401.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/127vol196127289",
       "title": "12月7日（月）vol.196：今週の注目、12月7日は介護保険の2割負担の議論、8日は厚労省が高齢者の年齢区分の会議、9日は中医協の薬価専門部会",

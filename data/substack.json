@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T12:25:53.806Z",
+  "updated_at": "2026-12-09T02:27:03.699Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/129vol198rock-healthairesolvd81200",
+      "title": "12月9日（水）vol.198：Rock Healthレビュー、病院の物品購入の払いすぎをAIエージェントで止めるResolvdに投資、8病院のグループではカタログ外の購入のうち1200万ドル分にすでに契約",
+      "url": "https://hiroakikato.substack.com/p/129vol198rock-healthairesolvd81200",
+      "published_date": "2026-12-09",
+      "excerpt": "水曜日です。今日はRock Healthレビューの回です！！\n今週のRock Weeklyは12月7日付で、タイトルは「Preventing supply chain waste at the source」。\n日本語にすると「サプライチェーンの無駄を、生まれる場所で防ぐ」です。\n中身は、Rock Health自身の新しい投資の発表でした。\n実は10月7日のメルマガで、病院のAIが保険会社への請求を増やしている話を書きました。\n今回は、病院の支出のほうを減らすAIです。\nそれでは、今日のニュースです！！\n◆Preventing supply chain waste at the source（…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!eWAb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77812917-4b5c-44b9-bb96-bea9fdc983a8_830x513.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/128vol197openevidencecedars-sinai60",
       "title": "12月8日（火）vol.197：OpenEvidence、電子カルテとつなぐ病院向けの版を全米の医療機関に無料で提供、Cedars-Sinaiでは質問の60%超がカルテの情報を使った答えに",

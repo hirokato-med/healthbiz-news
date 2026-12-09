@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-09T08:27:08.615Z",
+  "updated_at": "2026-12-09T12:26:08.152Z",
   "articles": [
+    {
+      "id": "8e259889-a34b-4d6e-8a25-808409ca0baa",
+      "created_at": "2026-12-09T12:26:08.152Z",
+      "published_date": "2026-12-09",
+      "category": "global",
+      "featured": false,
+      "title": "スウェーデンNeko Health、米国2拠点目をマイアミに開設。1時間499ドルの全身スキャン、初回後75%が次回を予約",
+      "source_name": "Neko Health",
+      "source_url": "https://www.prnewswire.com/news-releases/neko-health-opens-in-the-miami-area-bringing-the-most-valuable-hour-in-healthcare-to-south-florida-302961366.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS2050341/Neko-Health-opens-at-Aventura-Mall-in-Florida.jpg?id=OA3121616&p=facebook",
+      "summary": [
+        "SpotifyのDaniel Ek氏らが創業した予防医療のNeko Healthが、2026年12月9日にマイアミのAventura Mallで米国2拠点目を開いた。ニューヨークの待機リストは5万人を超えた。",
+        "1時間499ドル（約7.7万円）で皮膚・心血管・体組成・50以上の血液項目を調べ、その場で臨床医が結果を説明する。紹介先としてマイアミ大学の医療システムなどと連携する。",
+        "初回の後に75%、2回目の後に80%が次回を予約・前払いする。2027年1月にニューヨーク2拠点目、今後サンフランシスコとワシントンD.C.にも広げる。"
+      ],
+      "quote": {
+        "text": "What we've seen from more than 100,000 people is unmistakable: when people can see their health clearly and know what to do about it, they get healthier.",
+        "source": "Neko Health（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/neko-health-opens-in-the-miami-area-bringing-the-most-valuable-hour-in-healthcare-to-south-florida-302961366.html"
+      },
+      "comment": "ショッピングモールの中に、1時間で全身を調べる予防医療の拠点を広げています。自分が注目したのは、「初回の後に75%が次回を予約して前払いする」ところです。検査を1回きりで終わらせず、続けて通う仕組みになっています。日本の人間ドックや健診サービスにとっても、結果の説明とリピートの設計は参考になると思います。",
+      "status": "published",
+      "updated_at": "2026-12-09T12:26:08.152Z"
+    },
     {
       "id": "ae2c83d5-df1d-4c7d-8f7b-8b85e0abd2f5",
       "created_at": "2026-12-09T08:27:08.615Z",

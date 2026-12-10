@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-10T07:07:21.688Z",
+  "updated_at": "2026-12-10T08:26:38.082Z",
   "articles": [
+    {
+      "id": "3b34623c-febf-40b8-8a3e-431238851b61",
+      "created_at": "2026-12-10T08:26:38.082Z",
+      "published_date": "2026-12-10",
+      "category": "digital",
+      "featured": false,
+      "title": "大塚製薬とWelby、うつ病患者が日々の症状を記録して医師と共有する精神科向けアプリ「マイカルテmh」の提供を開始",
+      "source_name": "大塚製薬",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000204.000048278.html",
+      "source_url_2": "https://prtimes.jp/main/html/rd/p/000000009.000153486.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/48278/204/48278-204-4a211a39f3ceb2ddb18426086689623b-1381x877.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "大塚製薬がWelbyと共同開発した精神科向け治療支援アプリ「マイカルテmh」を2026年12月10日に提供開始した。開発元はWelby、提供元は大塚製薬。",
+        "うつ病患者が気分・睡眠・食欲や服薬状況を記録し、PHQ-9やGAD-7にも回答できる。患者の同意があれば医療者が「医療者用View」で確認できる。",
+        "症状を継続的に測って診療に生かすMBC（メジャメント・ベースド・ケア）の実践を支援する。アプリと医療者用Viewはともに無料。"
+      ],
+      "comment": "製薬会社が、精神科の診療で症状を数字で追う仕組みをアプリで支え始めました。自分が注目したのは、精神科では「客観的な指標となるバイオマーカーが十分に確立されていない」ので、日々の記録を診療に生かすという位置づけです。薬を売る会社が無料のアプリで診療の質に関わる形で、製薬のデジタル活用の一つの型になると思います。",
+      "status": "published",
+      "updated_at": "2026-12-10T08:26:38.082Z"
+    },
+    {
+      "id": "25b16918-db38-41a6-92a5-db3c990a1ac6",
+      "created_at": "2026-12-10T08:26:38.082Z",
+      "published_date": "2026-12-10",
+      "category": "dx",
+      "featured": false,
+      "title": "アルムとNTT、福島県只見町の簡易郵便局横の医療コンテナで「IOWN APN」を使った遠隔診療の実証を開始",
+      "source_name": "アルム",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000136.000044577.html",
+      "source_url_2": "https://prtimes.jp/main/html/rd/p/000000088.000181531.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/44577/136/44577-136-a7e09f9764c97218975bd3ffb4df1097-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "福島県只見町の遠隔診療の実証で、9月の公民館に続く第2拠点として、布沢簡易郵便局横の医療コンテナでNTTの「IOWN APN」を使う実証を12月に始めた。",
+        "患者は朝日診療所の看護師の付き添いでコンテナ内から同診療所の医師の診察を受け、必要に応じてポータブルのエコー検査も組み合わせる。",
+        "同じ拠点で通常のインターネット回線とIOWN APNを比べ、診療の質の違いを検証する。実証は2027年2月末までの予定。"
+      ],
+      "comment": "雪深い中山間地で、郵便局の横に置いた医療コンテナから診療所の医師につなぐ実証です。自分が注目したのは、医師が画面越しに見ながら判断するエコー検査のために、「同一拠点で通常のインターネット回線とIOWN APNを比較」するところです。看護師が付き添う遠隔診療で、どこまで回線の質が診療の質に効くのかを確かめる試みとして意味があると思います。",
+      "company": {
+        "name": "アルム",
+        "profile": "2001年4月設立。東京都渋谷区。資本金1億円。DeNAの子会社で未上場。医療関係者向けコミュニケーションアプリ「Join」や、遠隔医療支援ソリューション「Join Mobile Clinic」を開発・提供する。",
+        "url": "https://www.allm.net/",
+        "ceo": {
+          "name": "大谷駿明",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T08:26:38.082Z"
+    },
+    {
+      "id": "da6cfc81-6105-406d-b816-bc4eed6fd898",
+      "created_at": "2026-12-10T08:26:38.082Z",
+      "published_date": "2026-12-10",
+      "category": "dx",
+      "featured": false,
+      "title": "東京都済生会中央病院・DX CARE・LINE WORKS、予約電話のAI対応など病院の4業務でAI活用の共同検証を開始",
+      "source_name": "LINE WORKS",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000568.000020202.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/20202/568/20202-568-eb367ef1b63514b3f9bc7bac34d55e77-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "3者が「病院業務へのAI活用共同事業」の覚書を結び、2026年12月からLINE WORKSのAI製品で病院業務の効率化を検証する。",
+        "第一弾は、健診の予約電話へのAIの一次対応、FAXの紹介状や同意書のAI-OCR、カメラ映像による待合室の混雑把握、LINEでの健診案内の4業務。",
+        "病院は課題の提示と効果の評価、DX CAREは業務分析とシステム開発・運用、LINE WORKSはAI製品と技術支援を担う。"
+      ],
+      "comment": "病院の電話と紙の業務に、一般企業向けのAI製品を持ち込んで確かめる取り組みです。自分が注目したのは、病院内に拠点を置くDX CAREが「業務分析からシステム連携、運用までを一貫して担う」ところです。AIの製品があっても病院の業務の流れに合わせる役がいないと定着しないので、この間をつなぐ役割が病院DXの鍵になると思います。",
+      "company": {
+        "name": "DX CARE",
+        "profile": "2020年1月設立。東京都港区（東京都済生会中央病院内に実証研究室）。未上場。病院業務の分析、システムの開発・運用を手がける。",
+        "url": "https://www.dx-care.com/",
+        "ceo": {
+          "name": "嚴曉燮",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T08:26:38.082Z"
+    },
+    {
+      "id": "a208292b-614e-451b-a3d8-65f77eb225bc",
+      "created_at": "2026-12-10T08:26:38.082Z",
+      "published_date": "2026-12-10",
+      "category": "service",
+      "featured": false,
+      "title": "浅田レディースクリニック、地域の医療機関と連携する不妊治療モデル「Central ART Lab」の2年間の実績を論文で報告。98%が保険診療",
+      "source_name": "浅田レディースクリニック",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000034.000084430.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/84430/34/84430-34-98e6aa1cd38126f2bc6a653a442b27b4-1920x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "採卵・胚培養・胚移植は浅田レディース品川クリニックが担い、日常の超音波検査は患者の自宅や職場に近い連携医療機関が担う連携システムを2024年4月から運用している。",
+        "2026年3月までに全国13施設の連携医療機関から紹介された141組を対象に、利用率は60%、治療の98%が保険診療だった。女性の86%が就労していた。",
+        "厚生労働省保険局医療課の事務連絡に基づき保険診療として実施できる。今後の課題として、連携先ごとの超音波評価のばらつきを挙げている。"
+      ],
+      "comment": "体外受精の通院の多くを、近くの医療機関で済ませられるようにした連携の仕組みの実績です。自分が注目したのは、「日常の超音波検査は患者様のご自宅や職場に近い連携医療機関が担う」ところです。専門施設と地域の婦人科が役割を分けることで、働きながらの治療と地域格差の両方に効く形で、他の専門医療にも応用できると思います。",
+      "company": {
+        "name": "浅田レディースクリニック",
+        "profile": "2010年3月設立の医療法人。愛知県名古屋市。不妊治療専門のクリニックを名古屋と東京・品川で運営する。",
+        "url": "https://ivf-asada.jp/",
+        "ceo": {
+          "name": "浅田義正",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T08:26:38.082Z"
+    },
     {
       "id": "fe724895-4049-4aad-8d52-da9b73ee1003",
       "created_at": "2026-12-10T07:07:21.688Z",

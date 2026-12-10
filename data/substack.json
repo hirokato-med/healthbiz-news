@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T12:26:08.577Z",
+  "updated_at": "2026-12-10T02:27:53.309Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1210vol199googlemedgemma-2",
+      "title": "12月10日（木）vol.199：Google、医療向けのオープンモデル「MedGemma 2」を公開、電子カルテの記録を自分で取りにいく機能が入り、小さいモデルはスマホの中だけで動く",
+      "url": "https://hiroakikato.substack.com/p/1210vol199googlemedgemma-2",
+      "published_date": "2026-12-10",
+      "excerpt": "木曜日です。今日はGoogleの話をしていきます！！\nGoogleが12月3日に、医療向けのオープンモデル「MedGemma」の新しい版を公開しました。\n実は11月1日のメルマガで、シンガポールの病院がMedGemmaを自分のサーバーで動かす計画を書きました。\n今回は、そのMedGemmaが大きく新しくなったという発表です。\nそれでは、今日のニュースです！！\n◆Introducing MedGemma 2: our most advanced open model for healthcare（Google、2026年12月3日）\nhttps://blog.google/innovation-…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!s_1D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4343b55-3000-425e-9709-0cc000f73ae4_873x539.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/129vol198rock-healthairesolvd81200",
       "title": "12月9日（水）vol.198：Rock Healthレビュー、病院の物品購入の払いすぎをAIエージェントで止めるResolvdに投資、8病院のグループではカタログ外の購入のうち1200万ドル分にすでに契約",

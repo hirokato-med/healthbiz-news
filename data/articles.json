@@ -1,6 +1,195 @@
 {
-  "updated_at": "2026-12-09T12:26:08.152Z",
+  "updated_at": "2026-12-10T02:27:52.906Z",
   "articles": [
+    {
+      "id": "1dbada78-6231-4630-92ff-4d850b40e115",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "service",
+      "featured": false,
+      "title": "パーソナルドクターのウェルネス、シリーズBファーストクローズで約8.5億円を調達。累計約13.3億円に",
+      "source_name": "ウェルネス",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000076.000049636.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/49636/76/49636-76-9c54054235e08185252eaafe3c7adfa2-2400x1612.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "One Capitalとニッセイ・キャピタルが共同リードし、三菱UFJキャピタルなどの出資とSDFキャピタルからの借入れで約8.5億円を調達した。",
+        "専属医師が検査を設計し、検査結果やウェアラブルのデータをアプリに集めて伴走する「Wellness Membership」を提供する。",
+        "2024年4月のシリーズA以降、アクティブ会員は1,300名を超え、ARRは約3.4倍、蓄積した検査データ数は約5.3倍になった。"
+      ],
+      "comment": "経営者などに専属の医師が付く予防医療サービスが、シリーズBで約8.5億円を集めました。自分が注目したのは、「会員数の増加を上回るペースで、一人ひとりの経時的な健康データの蓄積が進んでいる」ところです。1回きりの人間ドックではなく、データを積み上げて続けて見る形にしたことが、予防医療が事業として伸びている理由だと思います。",
+      "company": {
+        "name": "ウェルネス",
+        "profile": "2018年6月設立。東京都千代田区。資本金1億円。未上場。専属医師が伴走するパーソナルドクターサービス「Wellness Membership」など、個別化した予防・ヘルスケアサービスを展開する。",
+        "url": "https://company.wellness.jp/",
+        "ceo": {
+          "name": "中田航太郎",
+          "bio": "医師。東京医科歯科大学医学部を卒業後、救急総合診療に従事。2018年6月にウェルネスを創業した。"
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
+    {
+      "id": "e5754d02-0a5a-4568-a24b-02c0db2ca070",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "digital",
+      "featured": false,
+      "title": "名古屋大学発のPulmoGate、間質性肺疾患のオンラインセカンドオピニオン支援を開始。専門医の遠隔検討を主治医にも共有",
+      "source_name": "PulmoGate",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000004.000191902.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/191902/4/191902-4-b4c61b58247c917ba490b1d42e1c19be-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "間質性肺疾患（ILD）の専門の呼吸器内科医と放射線科医が、CT画像と臨床情報をもとに遠隔で症例を検討するサービスを12月10日に始めた。",
+        "結果は患者にオンラインで説明し、レポートとして主治医にも共有する。費用は11万円（税込・自由診療）。",
+        "全国228の医療機関が参加し約2,800名の患者が参加した研究「PROMISE試験」の遠隔MDDシステムを基に開発した。"
+      ],
+      "comment": "専門医が少ない難しい肺の病気について、専門家の検討をオンラインで届けるサービスです。自分が注目したのは、「結果を患者に説明するとともに、主治医にも共有する」ところです。患者を専門施設に移すのではなく、地域の主治医の診療を支える形にしていて、臨床研究で作った仕組みを自費サービスとして事業にする例としても面白いと思います。",
+      "company": {
+        "name": "PulmoGate",
+        "profile": "2025年11月設立。愛知県名古屋市昭和区。資本金1億5,000万円。未上場。間質性肺疾患の遠隔MDD支援プラットフォームと、診断・治療からリハビリまでの臨床課題を解決するAIを開発する。",
+        "url": "https://pulmogate.com/",
+        "ceo": {
+          "name": "富永朋",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
+    {
+      "id": "a333f8ce-e68c-4fc9-9946-3be1f391b0c5",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "dx",
+      "featured": false,
+      "title": "在宅医療・介護の「ZEST」、令和8年度改定で新設の「包括型訪問看護療養費」に対応。算定要件の漏れを予定表で自動チェック",
+      "source_name": "ゼスト",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000088.000056654.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/56654/88/56654-88-2c7c6f9da6c3f391e9d527e86f71ef8e-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "高齢者向け住まいに併設・隣接する訪問看護ステーションの頻回訪問を1日定額で評価する「包括型訪問看護療養費」に対応する機能を加えた。",
+        "日中・夜間の訪問、1日の訪問回数と合計時間、正看護師等の訪問などの要件を踏まえて、スタッフを自動で割り当てる。",
+        "予定を変えるたびに利用者ごと・1日ごとに計7項目を自動で確かめ、本部は複数施設の算定状況をダッシュボードで把握できる。"
+      ],
+      "comment": "診療報酬改定で新しくできた訪問看護の定額払いに、スケジュール管理システムが対応しました。自分が注目したのは、算定要件を「『月に1回』ではなく『毎日、対象となる利用者全員分』チェックし続けなければならない」ところです。制度が細かくなるほど、現場の確認作業をシステムが肩代わりする需要が生まれていて、改定に合わせた機能の追加は在宅領域のDXの入り口になると思います。",
+      "company": {
+        "name": "ゼスト",
+        "profile": "東京都新宿区。未上場。在宅医療・介護向けに、訪問スケジュールを最適化する「ZEST SCHEDULE」や経営状況を可視化する「ZEST BOARD」などの収益改善プラットフォームを展開する。",
+        "url": "https://zest.jp/",
+        "ceo": {
+          "name": "一色淳之介",
+          "bio": "P&Gのマーケティング本部でヘアケアブランドを担当。YCPグループでマーケティング支援や新規事業のコンサルティングなどを手がけ、2022年にゼストの社長に就任した。"
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
+    {
+      "id": "81cf2c14-8a11-49bf-b8e5-36e67955814e",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "device",
+      "featured": false,
+      "title": "慶應発のLIFESCAPES、ヘッドフォン型の「脳波ヘッドセット」が医療機器認証と保険適用。2027年3月末ごろ発売",
+      "source_name": "LIFESCAPES",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000022.000140834.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/140834/22/140834-22-7f6809c8a98a94ae258991182628f70c-1480x1136.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "「LIFESCAPES 脳波ヘッドセット」がテレメトリー式脳波計（クラスII）として2026年10月27日に製造販売認証を取得した。",
+        "2026年12月1日に保険適用（区分A2・特定包括）が始まり、保険診療の脳波検査で使えるようになった。",
+        "ヘッドフォン型で装着は約2〜3分（自社評価）。2027年3月末ごろに販売を始める予定。"
+      ],
+      "comment": "脳と機械をつなぐ技術（BCI）を開発してきた会社が、脳波計を医療機器として製品にしました。自分が注目したのは、「ヘッドフォン型を採用し、装着時に自然に見える外観」にして、装着が約2〜3分という点です。BCIの研究で培った脳波の計測を、保険の脳波検査で使える製品にしたのは、研究開発型の医療機器スタートアップの進め方として現実的だと思います。",
+      "company": {
+        "name": "LIFESCAPES",
+        "profile": "2018年5月設立。慶應義塾大学発。未上場。BCI/BMI技術を基盤に、脳卒中後の上肢麻痺など中枢神経疾患領域のニューロリハビリテーション医療機器の研究開発と関連サービスを手がける。",
+        "url": "https://lifescapes.jp/",
+        "ceo": {
+          "name": "林正彬",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
+    {
+      "id": "ace655fc-91df-4ed1-b28e-2a37dd8498ad",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "device",
+      "featured": false,
+      "title": "ソレイジア・ファーマ、口内炎の痛みを和らげる「エピシル 口腔用液」が医科と保険薬局でも保険適用へ。2027年3月から",
+      "source_name": "ソレイジア・ファーマ",
+      "source_url": "https://www.release.tdnet.info/inbs/140120261209593885.pdf",
+      "image_url": "https://solasia.co.jp/common/img/og_img.png",
+      "summary": [
+        "2026年12月9日の中医協総会で、エピシルを歯科に加えて医科での使用と保険薬局での交付も保険適用の対象とすることが承認された。",
+        "保険適用は2027年3月1日の開始を予定し、正式な日は厚生労働省の通知で確定する。",
+        "エピシルは化学療法や放射線療法に伴う口内炎の痛みを和らげる液状の医療機器で、2018年5月からMeiji Seika ファルマが販売している。"
+      ],
+      "comment": "がん治療に伴う口内炎の痛みを和らげる医療機器の保険の範囲が、歯科から医科と薬局に広がります。自分が注目したのは、これまで「国内では歯科領域に限り保険適用されていた」ところです。がん治療を担う医科の医師が処方し、薬局で受け取れるようになることで、使われる場面が大きく増えると思います。",
+      "company": {
+        "name": "ソレイジア・ファーマ",
+        "listed": "東証グロース",
+        "profile": "化学療法や放射線療法に伴う口内炎の痛みを和らげる医療機器「エピシル」を開発し、国内ではパートナーのMeiji Seika ファルマが販売している。",
+        "url": "https://solasia.co.jp/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
+    {
+      "id": "9e180574-aea7-45c3-8ce7-8cc5287d0906",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "service",
+      "featured": false,
+      "title": "医薬品・医療機器開発の専門家プラットフォームxCARE、東京スター銀行からベンチャーデットで1億円を調達",
+      "source_name": "xCARE",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000017.000099309.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/99309/17/99309-17-7c8a2ffb7e379a6b49b0469bfa4eaa2d-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "東京スター銀行から、新株予約権付融資（ベンチャーデット）で1億円を調達した。実行日は2026年10月30日。",
+        "大手製薬企業や医療機器メーカー、規制当局などで経験を積んだ国内外の専門家約3,000名が登録し、業務委託で開発プロジェクトに加わる。",
+        "資金はAIを使ったマッチング精度の向上、専門家ネットワークの拡大、組織の強化に充てる。2026年6月にはシリーズAで6億円を調達した。"
+      ],
+      "comment": "薬や医療機器の開発に必要な専門家を、必要な時間だけ借りられる仕組みの会社が、銀行から1億円を調達しました。自分が注目したのは、「専任の人材を採用するほどの業務量はなくても、特定の局面で経験者の判断や実務が欠かせない」ところです。薬事や品質管理の人材が足りないスタートアップやアカデミアにとって、こうした外部の専門家は開発の進み方を左右すると思います。",
+      "company": {
+        "name": "xCARE",
+        "profile": "2022年1月設立。東京都目黒区（登記上本店は渋谷区）。資本金9,000万円。未上場。医薬品・医療機器の開発・事業化に特化した専門家プラットフォームの運営と、開発プロジェクトの実行支援を行う。",
+        "url": "https://xcareplatform.com",
+        "ceo": {
+          "name": "福永将",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
+    {
+      "id": "6e7b787f-dd90-404e-a1cd-bef36b50d936",
+      "created_at": "2026-12-10T02:27:52.906Z",
+      "published_date": "2026-12-10",
+      "category": "global",
+      "featured": false,
+      "title": "米Zocdoc、ChatGPTの中で医師の予約が完結。20万人超の医療者の空き枠を表示し、数クリックで予約",
+      "source_name": "Zocdoc",
+      "source_url": "https://www.prnewswire.com/news-releases/zocdoc-now-powers-real-time-appointment-booking-for-patients-in-chatgpt-302962405.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS1815010/ZOCDOC-Logo.jpg?id=OA3123618&p=facebook",
+      "summary": [
+        "医療機関の予約サービスZocdocが2026年12月9日、ChatGPTとの連携を発表。ChatGPTの中で空き枠を見て、保険の使える医療者を予約できる。",
+        "対象は200以上の診療科の20万人超の医療者と、1万以上の保険プラン。Zocdocに掲載済みの医療者は追加の連携なしで自動的に予約できる。",
+        "OpenAIはZocdocの「Care Access Network」に加わり、ほかにMetaのMuse、Google Gemini、Amazon Health AIなども参加している。"
+      ],
+      "quote": {
+        "text": "Millions of people ask ChatGPT health-related questions every day, and they shouldn't have to start over once they're ready to see a doctor.",
+        "source": "Zocdoc（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/zocdoc-now-powers-real-time-appointment-booking-for-patients-in-chatgpt-302962405.html"
+      },
+      "comment": "AIに健康の相談をした流れのまま、医師の予約までできるようになります。自分が注目したのは、Zocdocが自らを予約サイトではなく「healthcare access infrastructure」と呼び、ChatGPTのほかGoogle GeminiやAmazon Health AIともつながっている点です。日本でも、予約システムがAIの入口とつながるかが、患者の集め方を変えると思います。",
+      "status": "published",
+      "updated_at": "2026-12-10T02:27:52.906Z"
+    },
     {
       "id": "8e259889-a34b-4d6e-8a25-808409ca0baa",
       "created_at": "2026-12-09T12:26:08.152Z",

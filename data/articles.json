@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-11T08:26:08.389Z",
+  "updated_at": "2026-12-12T02:26:13.796Z",
   "articles": [
+    {
+      "id": "17cec11e-f63a-4529-91ef-ec7a560b008e",
+      "created_at": "2026-12-12T02:26:13.796Z",
+      "published_date": "2026-12-12",
+      "category": "global",
+      "featured": false,
+      "title": "米Lilly、飲むGLP-1薬「Foundayo（オルフォルグリプロン）」が2型糖尿病でもFDA承認。中外製薬が創製、経口セマグルチドとの直接比較で上回る",
+      "source_name": "Eli Lilly",
+      "source_url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS270365/ELI-LILLY-AND-COMPANY-LOGO.jpg?id=OA3127901&p=facebook",
+      "summary": [
+        "米FDAが2026年12月11日、1日1回の飲むGLP-1薬「Foundayo（オルフォルグリプロン）」を成人の2型糖尿病の血糖改善に承認した。肥満では4月に承認済み。",
+        "6,000人超が参加した第3相のACHIEVE試験で、経口セマグルチド（7mg・14mg）やダパグリフロジンと直接比べ、HbA1cの低下と体重減少で上回った。食事や飲み物のタイミングを気にせず飲める。",
+        "中外製薬が創製し、2018年にLillyが導入した。肥満・2型糖尿病で14か国で承認され、米国の大手PBM3社のうち2社が2型糖尿病で保険の対象にする。"
+      ],
+      "quote": {
+        "text": "For the millions of Americans living with type 2 diabetes, Foundayo gives them a new way to act: a once-daily GLP-1 pill, tested head-to-head, that improves blood sugar and body weight, along with showing reductions in many markers of cardiovascular risk.",
+        "source": "Eli Lilly（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+      },
+      "comment": "注射が中心だったGLP-1薬に、食事の時間を気にせず飲める薬が2型糖尿病でも加わりました。自分が注目したのは、「Orforglipron was discovered by Chugai Pharmaceutical」とあるように、日本の製薬会社が見つけた化合物だという点です。飲み薬は注射より処方のハードルが下がるので、日本でも承認されれば、糖尿病と肥満の治療の入口が大きく変わると思います。",
+      "status": "published",
+      "updated_at": "2026-12-12T02:26:13.796Z"
+    },
     {
       "id": "bb2c8f7a-9608-480f-8166-257931bb700f",
       "created_at": "2026-12-11T08:26:08.389Z",

@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-11T12:25:54.584Z",
+  "updated_at": "2026-12-12T02:26:14.190Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1212vol201nature",
+      "title": "12月12日（土）vol.201：Nature、人型ロボットの手術が初めて成功、外科医の遠隔操作でブタの胆のうを摘出、専用の手術ロボットにはまだ及ばず",
+      "url": "https://hiroakikato.substack.com/p/1212vol201nature",
+      "published_date": "2026-12-12",
+      "excerpt": "土曜日です。今日は人型ロボットの手術の話をしていきます！！\n「Nature」が12月9日に、人型ロボットで手術をしたカリフォルニア大学サンディエゴ校の研究者のインタビューを載せました。\n10月25日のメルマガで、イーロン・マスクの話から「医療で足りないのは手」だと書いていて、\n今回は、その手の仕事の中でも特に難しい手術に人型ロボットが入ったという研究です。\nそれでは、今日のニュースです！！\n◆Humanoid robots have achieved a surgical first — what comes next?（Nature、2026年12月9日）\nhttps://www.natur…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!2WUK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb927c5e4-9297-4b77-9bc8-fc1ab59fac58_718x535.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1211vol200200ai3",
       "title": "12月11日（金）vol.200：【200号記念】これまでのメルマガを並べて見えた医療AIの3つの変化、「答える」から「動く」「病院の中に入る」へ",

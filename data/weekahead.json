@@ -1,6 +1,92 @@
 {
-  "updated_at": "2026-12-05T21:23:19.352Z",
+  "updated_at": "2026-12-12T21:23:34.793Z",
   "issues": [
+    {
+      "id": "weekahead-2026-12-13",
+      "published_date": "2026-12-13",
+      "title": "来週の注目｜中医協が週2回、障害福祉の報酬改定も議論入り",
+      "week": "12/14–12/20",
+      "note": "来週は、中医協が16日と18日の2回開かれ、年末に向けた薬価の議論が続きます。自分が注目しているのは、14日の障害福祉報酬改定検討チームです。議題は「令和9年度障害福祉報酬改定に向けて」で、改定に向けた議論が横断的な事項から始まります。同じ14日には介護保険部会もあり、要介護認定の調査の委託が議題に挙がっていて、介護と障害福祉の事業者にとって制度の方向が見えてくる週だと思います。",
+      "sections": [
+        {
+          "name": "決算発表",
+          "items": [
+            {
+              "date": "2026-12-14",
+              "label": "カラダノート 2027年7月期 第1四半期決算",
+              "note": "東証グロース",
+              "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx"
+            },
+            {
+              "date": "2026-12-15",
+              "label": "サンバイオ 2027年1月期 第3四半期決算",
+              "note": "東証グロース",
+              "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx"
+            },
+            {
+              "date": "2026-12-15",
+              "label": "笑美面 2026年10月期 決算",
+              "note": "東証グロース",
+              "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx"
+            },
+            {
+              "date": "2026-12-15",
+              "label": "クラシコ 2026年10月期 決算",
+              "note": "東証グロース",
+              "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx"
+            }
+          ]
+        },
+        {
+          "name": "政策・審議会",
+          "items": [
+            {
+              "date": "2026-12-14",
+              "label": "第141回 社会保障審議会 介護保険部会",
+              "note": "議題: 持続可能性の確保、要介護認定の調査の委託など",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77886.html"
+            },
+            {
+              "date": "2026-12-14",
+              "label": "障害福祉報酬改定検討チーム",
+              "note": "議題: 令和9年度障害福祉報酬改定に向けて（横断的事項等）",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77953.html"
+            },
+            {
+              "date": "2026-12-15",
+              "label": "令和8年度第1回 介護保険福祉用具・住宅改修評価検討会",
+              "note": "議題: 通信機能を備えた福祉用具の取扱いなど",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77932.html"
+            },
+            {
+              "date": "2026-12-16",
+              "label": "中医協 薬価専門部会（第255回）・総会（第665回）",
+              "note": "YouTubeで配信。議題は前日までに掲載予定",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77972.html"
+            },
+            {
+              "date": "2026-12-16",
+              "label": "第12回 電子処方箋等検討ワーキンググループ",
+              "note": "議題: 電子処方箋管理サービスの機能追加・改善など",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77876.html"
+            },
+            {
+              "date": "2026-12-16",
+              "label": "第23回 高齢者医薬品適正使用検討会",
+              "note": "議題: 令和8年度事業の中間報告など",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77719.html"
+            },
+            {
+              "date": "2026-12-18",
+              "label": "中医協 総会（第666回）・薬価専門部会（第256回）",
+              "note": "YouTubeで配信。議題は前日までに掲載予定",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77973.html"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-12T21:23:34.793Z"
+    },
     {
       "id": "weekahead-2026-12-06",
       "published_date": "2026-12-06",

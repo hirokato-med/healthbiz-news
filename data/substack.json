@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-13T12:26:02.328Z",
+  "updated_at": "2026-12-14T02:26:43.595Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1214vol20312141618",
+      "title": "12月14日（月）vol.203：今週の注目、12月14日は介護保険部会と障害福祉の報酬改定、16日と18日は中医協",
+      "url": "https://hiroakikato.substack.com/p/1214vol20312141618",
+      "published_date": "2026-12-14",
+      "excerpt": "月曜日です。今日は「今週の注目」の話をしていきます！！\n自分がやっている「Healthcare Business News」では、毎週、次の週の決算、国の会議、学会やイベントをまとめた「来週の注目」を出しています。\n今週は年末の予算編成に向けて診療報酬と障害福祉の報酬、介護の負担の会議が続くので、医療に近いものを中心に紹介していきます。\nそれでは、今日のニュースです！！\n◆来週の注目｜中医協が週2回、障害福祉の報酬改定も議論入り（Healthcare Business News、2026年12月13日）\nhttps://hirokato-med.github.io/healthbiz-news…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!pcC1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff171cd8a-9f93-4fec-9829-5e4a50d898c5_1424x666.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1213vol202bioscopeaidoctors-dataai",
       "title": "12月13日（日）vol.202：医師が創業したBioscope.ai、検査会社のDoctor’s Dataと提携、腸内細菌などの検査の結果をAIがゲノムや過去の記録と合わせて解析する",

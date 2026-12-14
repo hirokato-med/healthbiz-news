@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-14T08:26:44.875Z",
+  "updated_at": "2026-12-14T12:26:06.222Z",
   "articles": [
+    {
+      "id": "1038213a-3aaf-4f5b-a249-e6e4da7092c9",
+      "created_at": "2026-12-14T12:26:06.222Z",
+      "published_date": "2026-12-14",
+      "category": "global",
+      "featured": false,
+      "title": "米Medtronic、頸動脈治療機器の米Contego Medicalの買収を完了。3億8,000万ドル（約590億円）、FDA承認の新システムを商用化へ",
+      "source_name": "Medtronic",
+      "source_url": "https://www.prnewswire.com/news-releases/medtronic-completes-acquisition-of-contego-medical-expanding-leadership-in-next-generation-carotid-therapies-302966280.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS1942872/Medtronic-Logo.jpg?id=OA3128385&p=facebook",
+      "summary": [
+        "Medtronicが2026年12月14日、頸動脈疾患と末梢の血栓除去の医療機器を手がける未上場の米Contego Medicalの買収を完了した。買収額は3億8,000万ドル（約590億円）で、買収後の追加支払いの可能性がある。",
+        "FDAの承認を新たに得た、塞栓保護を組み込んだ頸動脈血行再建システム「Neuroguard IEP Direct」の商用化をまもなく始める。",
+        "MedtronicはContegoの血栓除去デバイスを2025年から販売しており、米国での販売提携を経ての買収となる。"
+      ],
+      "quote": {
+        "text": "Completing this acquisition is an important step forward in our ambition to become an undisputed leader in carotid revascularization.",
+        "source": "Medtronic（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/medtronic-completes-acquisition-of-contego-medical-expanding-leadership-in-next-generation-carotid-therapies-302966280.html"
+      },
+      "comment": "医療機器の最大手が、販売を任されていたスタートアップを買収しました。自分が注目したのは、まず米国での販売提携で製品を扱い、FDAの承認が出たところで会社ごと取り込む順番です。日本の医療機器スタートアップにとっても、大手との販売提携が買収につながる出口の一つの形として参考になると思います。",
+      "status": "published",
+      "updated_at": "2026-12-14T12:26:06.222Z"
+    },
     {
       "id": "7f4203b8-dd6a-4384-9460-f91d857bfe31",
       "created_at": "2026-12-14T08:26:44.875Z",

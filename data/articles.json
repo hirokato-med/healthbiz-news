@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-15T08:26:26.090Z",
+  "updated_at": "2026-12-15T12:26:18.103Z",
   "articles": [
+    {
+      "id": "9559a8fe-210f-4a1d-a75c-76886f4d1ef8",
+      "created_at": "2026-12-15T12:26:18.103Z",
+      "published_date": "2026-12-15",
+      "category": "earnings",
+      "featured": false,
+      "title": "イメージワン、2027年9月期の純損失予想を2.9億円から1.6億円に縮小。貸倒引当金の戻入益を計上、営業損失予想は据え置き",
+      "source_name": "イメージワン",
+      "source_url": "https://www.release.tdnet.info/inbs/140120261215597281.pdf",
+      "ir_url": "https://www.imageone.co.jp/ir/news/",
+      "ir_docs": [],
+      "image_url": "https://www.imageone.co.jp/asset/img/common/ogp.jpg",
+      "earnings": {
+        "period": "2027年9月期 通期予想の修正",
+        "kind": "業績予想の修正",
+        "segment": "医療DX",
+        "columns": [
+          "修正後",
+          "前回予想",
+          "前回予想比"
+        ],
+        "compare_note": "純利益は親会社株主に帰属する当期純利益。",
+        "rows": [
+          {
+            "label": "売上高",
+            "value": "16.4億円",
+            "prev": "16.4億円",
+            "change": "0.0%"
+          },
+          {
+            "label": "営業利益",
+            "value": "△1.24億円",
+            "prev": "△1.24億円",
+            "change": "赤字"
+          },
+          {
+            "label": "純利益",
+            "value": "△1.56億円",
+            "prev": "△2.90億円",
+            "change": "赤字縮小"
+          }
+        ],
+        "forecast": "売上高と営業損失の予想は据え置き。経常損失は2.26億円から2.21億円に、純損失は2.90億円から1.56億円に縮小。前期（2026年9月期）実績は売上高5.2億円・営業損失5.5億円・純損失7.4億円。"
+      },
+      "summary": [
+        "同日公表の株式取得に関する開示のとおり、2027年9月期第1四半期に営業外収益と特別利益を計上する見込みとなった。",
+        "遅延損害金5百万円を営業外収益に、貸倒引当金戻入益1億29百万円を特別利益に計上する。",
+        "本業の売上高16.4億円・営業損失1.24億円の予想は変えていない。"
+      ],
+      "comment": "本業の見通しは変わらず、貸倒引当金の戻し入れという一時的な利益で最終赤字が縮む修正です。医療画像システムの事業で営業黒字にできるかが、引き続きこの会社の焦点だと思います。",
+      "company": {
+        "name": "イメージワン",
+        "listed": "東証スタンダード（2667）",
+        "financials": "2027年9月期は売上高16億39百万円・営業損失1億24百万円・純損失1億56百万円を予想（12月15日修正）。",
+        "profile": "病院向けのPACS（医療用画像管理システム）や電子カルテなどの医療情報システムと、ドローン測量用ソフトなどの地球環境ソリューションを手がける。",
+        "url": "https://www.imageone.co.jp/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-15T12:26:18.103Z"
+    },
+    {
+      "id": "d88c060a-dfb3-4bb1-af3b-195dfa5b5235",
+      "created_at": "2026-12-15T12:26:18.103Z",
+      "published_date": "2026-12-15",
+      "category": "global",
+      "featured": false,
+      "title": "米Nyra Medical、僧帽弁の修復デバイスでシリーズB 7,700万ドル（約120億円）を調達。Medtronicも既存投資家として参加",
+      "source_name": "Nyra Medical",
+      "source_url": "https://www.prnewswire.com/news-releases/nyra-medical-closes-77-million-series-b-financing-to-advance-novel-mitral-valve-repair-technology-302967060.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS1398321/Nyra-Medical-Logo.jpg?id=OA3126904&p=facebook",
+      "summary": [
+        "機能性僧帽弁閉鎖不全症の治療機器を開発する米Nyra Medicalが、シリーズBで7,700万ドル（約120億円）の調達を完了した。NorwestとArboretum Venturesが共同リードし、Medtronicなど既存投資家も参加した。",
+        "開発中の「CARLEN」システムは、もともとの僧帽弁の弁尖1枚を補強して閉じ合わせを改善するもので、足の付け根の血管から心臓に届ける低侵襲の方法で入れる。",
+        "資金は米国とブラジルで登録中の早期実現可能性試験（ENHANCE）など、臨床評価と開発に使う。"
+      ],
+      "quote": {
+        "text": "This financing gives Nyra the resources to build on our early clinical experience and advance a fundamentally different approach to mitral valve repair.",
+        "source": "Nyra Medical（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/nyra-medical-closes-77-million-series-b-financing-to-advance-novel-mitral-valve-repair-technology-302967060.html"
+      },
+      "comment": "カテーテルで心臓の弁を治す機器のスタートアップが、早期の臨床段階で大型の資金を集めました。自分が注目したのは、既存投資家にMedtronicが入っているところです。前日にMedtronicが販売提携先の会社を買収した例もあり、大手が早い段階から出資して将来の選択肢を持つ形は、日本の医療機器スタートアップの資金調達にも参考になると思います。",
+      "status": "published",
+      "updated_at": "2026-12-15T12:26:18.103Z"
+    },
     {
       "id": "ef673206-65de-4f5c-baf7-42c1bad16915",
       "created_at": "2026-12-15T08:26:26.090Z",
@@ -14,9 +98,9 @@
       "summary": [
         "医療法人AGRIEのアグリホームクリニックが2026年12月15日、通院が難しい人の夜間・休日の急な体調変化に24時間365日対応する相談窓口「アグリSOS」を始めた。対象は東京都杉並区・西東京市と埼玉県川越市・朝霞市。",
         "電話で状況を聞き、必要に応じて看護師が自宅を訪れ、医師がオンラインで診察する（D to P with N）。対応後はケアマネジャーに結果を報告する。",
-        "電話受付は遠隔医療アプリ「LEBER」のリーバーが担う。費用は保険診療の自己負担分にシステム利用料3,300円と薬代がかかる。"
+        "電話受付と振り分けは、遠隔医療アプリ「LEBER」のリーバーが新事業「リーバーSOS」として担い、AGRIEの4院が第1弾の導入先。リーバーの代表もAGRIE理事長の伊藤俊一郎氏。費用は保険診療の自己負担分にシステム利用料3,300円と薬代。"
       ],
-      "comment": "在宅の高齢者が夜中に具合が悪くなったとき、救急車を呼ぶか迷う場面に応える窓口です。自分が注目したのは、救急搬送された人の6割超が65歳以上で、約半数が入院の要らない軽症だったという数字を背景に、看護師が自宅に行き医師が画面越しに診る形にしたところです。夜間の電話受付を遠隔医療の会社に任せる分担は、在宅医療の夜の体制を作る一つのやり方だと思います。",
+      "comment": "在宅の高齢者が夜中に具合が悪くなったとき、救急車を呼ぶか迷う場面に応える窓口です。自分が注目したのは、訪問診療をまだ使っていない人の「困った」を入口に、看護師が自宅に行き医師が画面越しに診る形にしたところです。電話受付と振り分けを遠隔医療の仕組みとして切り出し、他の在宅医療クリニックにも広げるとしていて、在宅医療の夜の体制を地域で共有する一つのやり方だと思います。",
       "company": {
         "name": "医療法人AGRIE",
         "profile": "2015年5月設立の医療法人。在宅医療・訪問看護・介護事業などを手がけ、アグリホームクリニック（すぎなみ／にしとうきょう／かわごえ／あさか）を運営する。",
@@ -27,7 +111,8 @@
         }
       },
       "status": "published",
-      "updated_at": "2026-12-15T08:26:26.090Z"
+      "updated_at": "2026-12-15T08:26:26.090Z",
+      "source_url_2": "https://prtimes.jp/main/html/rd/p/000000199.000033619.html"
     },
     {
       "id": "d9a3f2bb-f878-4943-bf73-efcfb24b55c0",

@@ -1,6 +1,176 @@
 {
-  "updated_at": "2026-12-15T12:26:18.103Z",
+  "updated_at": "2026-12-16T02:28:38.567Z",
   "articles": [
+    {
+      "id": "794df020-8902-436e-840d-5f01e8ac67a2",
+      "created_at": "2026-12-16T02:28:38.567Z",
+      "published_date": "2026-12-16",
+      "category": "dx",
+      "featured": false,
+      "title": "パパゲーノの障害福祉向けアプリ「AI支援さん」、AHCグループが135事業所に全社導入。法定委員会の議事録と実施状況を本部で一元把握",
+      "source_name": "パパゲーノ",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000051.000098762.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/98762/51/98762-51-032a0eb34c6057e3b4143a0a199f4575-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "障害福祉の現場向けDXアプリ「AI支援さん」を開発するパパゲーノは、AHCグループ（東証グロース）が全国で運営する135の福祉・介護事業所と本部への全社導入を始めた。グループ外の約70事業所とあわせ、導入は200事業所を超えた。",
+        "第1弾として2027年1月から本部の各部門で「議事録・法定委員会管理機能」の先行運用を始め、全体研修を経て2月から全事業所で本格稼働する予定。",
+        "虐待防止委員会や身体拘束適正化委員会などの法定委員会、研修、訓練の議事録作成をAIで効率化し、実施状況を本部と各事業所が同じ画面で把握できるようにする。"
+      ],
+      "comment": "障害福祉の事業所では、虐待防止や身体拘束適正化の委員会、BCPの研修など、法令で決まった実施と記録が増え、できていないと報酬の減算対象になるものもあります。自分が注目したのは、記録をAIで楽にするだけでなく、135拠点の実施状況を本部が同じ画面で確認できるところです。多拠点の事業者ほど、この「漏れがないか」の管理に価値が出ると思います。",
+      "company": {
+        "name": "パパゲーノ",
+        "profile": "東京都杉並区。未上場。2022年3月設立。障害福祉の現場向けDXアプリ「AI支援さん」を開発・提供する。",
+        "url": "https://papageno.co.jp/",
+        "ceo": {
+          "name": "田中康雅",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-16T02:28:38.567Z"
+    },
+    {
+      "id": "7f5ce9df-d5c3-4050-b98b-6f27e0b96d70",
+      "created_at": "2026-12-16T02:28:38.567Z",
+      "published_date": "2026-12-16",
+      "category": "service",
+      "featured": false,
+      "title": "メディフォンとミナカラ、外国人向け不動産のE-HOUSINGと提携。短期賃貸の滞在者に32言語の通訳付きオンライン診療を案内",
+      "source_name": "メディフォン",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000097.000154534.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/154534/97/154534-97-d6a38dc463871d0a10ec1ea5a45d86b7-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "医療通訳のメディフォン、オンライン診療とオンライン特化型調剤薬局のミナカラ、外国人向け不動産仲介のE-HOUSINGの3社が、日本に滞在・居住する外国人の医療アクセス支援で業務提携した。",
+        "メディフォンとミナカラが共同提供する訪日外国人向けサービス「Online Doctor for tourists」を、E-HOUSINGが扱う短期賃貸物件の滞在者を中心に、入居時の案内や物件内のQRコード付き多言語案内で紹介する。",
+        "32言語の医療通訳を介した診療・服薬指導から処方薬の配送まで対応する。今後は日本で住まいを探す外国人への案内も進める。"
+      ],
+      "comment": "訪日客向けのオンライン診療を、ホテル以外の短期賃貸の物件に広げる提携です。自分が注目したのは、常駐スタッフのいない物件でも、QRコードから予約・問診をして、通訳付きの診療から薬の配送まで受けられるところです。外国人の医療アクセスは病院側の通訳対策が中心でしたが、住まいの入口で案内する形は、不動産会社との組み方として参考になると思います。",
+      "company": {
+        "name": "メディフォン",
+        "profile": "東京都港区。未上場。資本金4億5,200万円。医療機関向けの遠隔医療通訳や、健康管理SaaS「mediment」による企業の健康経営支援を手がける。",
+        "url": "https://mediphone.co.jp/",
+        "ceo": {
+          "name": "澤田真弓",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-16T02:28:38.567Z"
+    },
+    {
+      "id": "f5463418-afaf-49a0-a8ae-402a94db8071",
+      "created_at": "2026-12-16T02:28:38.567Z",
+      "published_date": "2026-12-16",
+      "category": "service",
+      "featured": false,
+      "title": "エーテンラボ「みんチャレ禁煙」、大手製薬の10健保が合同で実施。173人が参加し、回答者の55.1%が禁煙に成功",
+      "source_name": "エーテンラボ",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000185.000024217.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/24217/185/24217-185-9fdb4b2c00e9def479895cbae7f6b856-940x528.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "習慣化アプリ「みんチャレ」のエーテンラボが、内資5社・外資5社の大手製薬会社の健康保険組合10団体による「ファーマみんチャレ禁煙」の結果を公表した。10健保の合計目標100人に対し173人が参加した。",
+        "参加者の約6割が喫煙歴20年以上だったが、最終報告の回答者158人のうち87人（55.1％）が禁煙に成功した。",
+        "複数の企業・健保が合同で申し込む「グループ参加プラン」を使い、準備費用を通常の半額（20万円→10万円）、最低実施人数を通常の半分（20人→各健保10人）に抑えた。"
+      ],
+      "comment": "喫煙者が少ない健保ほど、単独では参加者が集まらず禁煙施策を続けにくいという悩みがあります。自分が注目したのは、同じ業界の10健保がまとまって申し込み、費用と最低人数を下げて実施したところです。健保の保健事業を業界のコンソーシアムで導入する形は、規模の小さい健保が新しいデジタルのサービスを試す方法として広がりそうです。",
+      "company": {
+        "name": "エーテンラボ",
+        "profile": "東京都中央区。未上場。2016年12月設立。習慣化アプリ「みんチャレ」を開発・運用し、企業・健康保険組合向けの禁煙支援プログラムも提供する。",
+        "url": "https://a10lab.com",
+        "ceo": {
+          "name": "長坂剛",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-16T02:28:38.567Z"
+    },
+    {
+      "id": "27e9a83c-dc37-4ad6-bec5-7c6920fb7fdc",
+      "created_at": "2026-12-16T02:28:38.567Z",
+      "published_date": "2026-12-16",
+      "category": "service",
+      "featured": false,
+      "title": "ORANGE kitchen、健保・自治体向け睡眠改善プログラム「ねむりえ」を正式提供。厚労省のPFS事業で就労日の睡眠が平均38分延びる",
+      "source_name": "ORANGE kitchen",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000004.000132874.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/132874/4/132874-4-b5ef3350ea143c43c13f494baba537e5-2400x1260.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "ORANGE kitchenが、健康保険組合・自治体向けの睡眠習慣改善プログラム「ねむりえ」の正式提供を始めた。厚生労働省の成果連動型民間委託契約方式（PFS）モデル事業として2年度にわたり効果を検証した。",
+        "2025年度の事業では、就労日の平均睡眠時間が6.14時間から6.78時間に延び（＋38分）、睡眠の質（PSQI）の改善者が85.4％、ストレス指標（GHQ-12）の改善者が90.7％で、設定したすべての成果目標を達成した。",
+        "健診の問診で「十分な睡眠がとれていない」と答えた加入者を対象に、睡眠計測のウェアラブル、アイマスクなどの眠活グッズ、医療職のオンライン個別面談を組み合わせ、約2か月で改善を目指す。"
+      ],
+      "comment": "健保の保健事業は食事・運動・体重が中心で、睡眠に絞った介入はまだ多くの健保・自治体で行われていません。自分が注目したのは、厚労省のPFS（成果連動型）の事業で2年度検証し、成果目標をすべて達成したと数字で示しているところです。成果に応じて払う仕組みで実績を作ってから健保・自治体に広げる流れは、ヘルスケアのスタートアップの売り方として参考になると思います。",
+      "company": {
+        "name": "ORANGE kitchen",
+        "profile": "東京都渋谷区。未上場。ヘルスケア事業とフードクリエイティブ事業を手がける。",
+        "url": "https://orangekitchen.co.jp",
+        "ceo": {
+          "name": "若子みな美",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-16T02:28:38.567Z"
+    },
+    {
+      "id": "ab17addf-22cc-42cd-b9c3-53d3c23892dd",
+      "created_at": "2026-12-16T02:28:38.567Z",
+      "published_date": "2026-12-16",
+      "category": "policy",
+      "featured": false,
+      "title": "日本経営、全国330医療圏の分析資料「医療需給総覧」Ver.2.0を無償公開。令和7年国勢調査などを反映し、医療・介護需要の将来推計を更新",
+      "source_name": "日本経営",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000085.000105083.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/105083/85/105083-85-726212830279d6c30b84969a73d6f69f-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "日本経営が、全国330の医療圏を対象にした地域医療分析資料「医療需給総覧」Ver.2.0を無償公開した。2026年3月公開のVer.1.0への反響を踏まえて更新した。",
+        "令和7年国勢調査、令和7年度病床機能報告、令和6年度DPC退院患者調査などを反映し、DPC退院患者数、手術件数、在宅医療需要、要介護者数などの将来推計を更新した。",
+        "医療圏ごとに着眼点を解説するコメントを付け、出典を明記すれば引用・再利用ができる。データは4月・8月・12月頃に定期更新する予定。"
+      ],
+      "comment": "次の地域医療構想の検討が各地で本格化するなか、人口や医療需要のデータ集めと分析が自治体の大きな負担になっています。自分が注目したのは、330の医療圏すべてを無償で公開し、出典を書けば再利用できるうえ、年3回更新するとしているところです。共通の基礎資料があれば、自治体と病院が同じ数字を前提に議論を始められると思います。",
+      "company": {
+        "name": "日本経営",
+        "profile": "大阪府豊中市。未上場。1999年設立（日本経営グループの創業は1967年）。医療・介護・福祉などの経営コンサルティングを手がける。",
+        "url": "https://nihon-keiei.co.jp/",
+        "ceo": {
+          "name": "橋本竜也",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-16T02:28:38.567Z"
+    },
+    {
+      "id": "81367a39-7223-48c5-b92f-7a78540ab731",
+      "created_at": "2026-12-16T02:28:38.567Z",
+      "published_date": "2026-12-16",
+      "category": "global",
+      "featured": false,
+      "title": "米GRAIL、血液1回で多くのがんを調べる「Galleri」がFDA承認。複数がん検出検査として初、価格は799ドル（約12万円）に引き下げ",
+      "source_name": "GRAIL",
+      "source_url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+      "image_url": "https://grail.com/wp-content/uploads/2026/12/GRAIL-October-2026_MCDT-13.jpg",
+      "summary": [
+        "米GRAILは、複数のがんを1回の採血で調べる検査「Galleri」が米食品医薬品局（FDA）の承認を受けたと発表した。複数がん検出検査としてFDAが承認したのは初めて。対象は、がんの疑いで精密検査中ではない50歳以上の成人。",
+        "約100種類のがんとサブタイプのシグナルを調べ、陽性の場合はがんのある臓器や組織も予測する。臨床試験PATHFINDER 2では、検出したがんの49％がステージI〜II、69％がステージI〜IIIで見つかった。",
+        "承認にあわせて価格を799ドル（約12万円）に引き下げた。同社によると、米国で毎年見つかるがんのうち、推奨されている検診で見つかるのは14％にとどまる。"
+      ],
+      "quote": {
+        "text": "For the first time, physicians and their patients have a safe and effective FDA-approved blood test to screen for approximately 100 distinct cancer types and subtypes at once, including at early stages of disease when curative treatment may be possible.",
+        "source": "Josh Ofman, CEO, GRAIL",
+        "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/"
+      },
+      "comment": "血液1回で多くのがんを調べる検査が、米国で初めて承認されました。自分が注目したのは、承認と同時に価格を799ドルに下げ、利用を広げにいっているところです。推奨されている検診で見つかるがんは一部にとどまり、検診のないがんをどう拾うかが課題です。日本でも人間ドックなどでの使われ方と、価格の扱いが議論になると思います。",
+      "company": {
+        "name": "GRAIL",
+        "listed": "Nasdaq（GRAL）",
+        "profile": "米カリフォルニア州サニーベール。がんを治せる早い段階で見つけることを掲げ、血液による複数がん検出検査「Galleri」を手がける。",
+        "url": "https://grail.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-16T02:28:38.567Z"
+    },
     {
       "id": "9559a8fe-210f-4a1d-a75c-76886f4d1ef8",
       "created_at": "2026-12-15T12:26:18.103Z",

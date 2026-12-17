@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T08:28:14.927Z",
+  "updated_at": "2026-12-17T12:26:17.099Z",
   "articles": [
+    {
+      "id": "63064a06-0e41-4804-9d56-7881d898e7fd",
+      "created_at": "2026-12-17T12:26:17.099Z",
+      "published_date": "2026-12-17",
+      "category": "global",
+      "featured": false,
+      "title": "Medtronic、血管内の石灰化を砕く「血管内砕石術（IVL）」のSpectrumedicsに最大8,000万ドル（約124億円）を出資。冠動脈用システムを海外で販売し、将来の買収権も",
+      "source_name": "Medtronic",
+      "source_url": "https://www.prnewswire.com/news-releases/medtronic-expands-coronary-and-peripheral-calcium-management-portfolio-with-investment-in-spectrumedics-302970154.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS1942872/Medtronic-Logo.jpg?id=OA3135682&p=facebook",
+      "summary": [
+        "医療機器大手Medtronicが、血管内砕石術（IVL）システムを手がけるSpectrumedicsに最大8,000万ドル（約124億円）を戦略投資すると発表した。冠動脈用の「Sonico-CX」IVLシステムを国際的に販売し、所定の節目を達成すれば同社を買収できるオプションも持つ。",
+        "IVLは、音響の圧力波で動脈の石灰化を砕き、その後の治療をしやすくする技術。石灰化した病変はステントなどの機器を通したり広げたりしにくくする。Sonico-CXは冠動脈のステント留置前の低圧バルーン拡張に使い、7サイズのバルーンを持つ。",
+        "契約には、開発中の末梢動脈疾患向けIVLのパイプラインも含む。Medtronicは、この取引が2027年度の1株当たり利益に中立的で、その後は中立から増益要因になると見込む。"
+      ],
+      "quote": {
+        "text": "Our investment in Spectrumedics is an important step in strengthening our portfolio of solutions for calcified coronary lesions. By bringing this IVL technology to our customers, we're building on our commitment to support physicians with the tools they need to deliver high-quality patient care.",
+        "source": "Lara Barghout, Medtronic（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/medtronic-expands-coronary-and-peripheral-calcium-management-portfolio-with-investment-in-spectrumedics-302970154.html"
+      },
+      "comment": "心臓の血管の治療機器で、Medtronicが成長市場の血管内砕石術に入るための出資です。自分が注目したのは、まず出資と販売権を得て、節目を達成したら買収できる権利を持つという段階を踏んだ形にしているところです。今月はContego Medicalの買収完了や、Nyra Medicalの資金調達への既存投資家としての参加もあり、大手がスタートアップを早い段階から取り込む動きが続いていると思います。",
+      "company": {
+        "name": "Medtronic",
+        "listed": "NYSE（MDT）",
+        "profile": "アイルランド・ゴールウェイに本社を置く医療機器大手。",
+        "url": "https://www.medtronic.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-17T12:26:17.099Z"
+    },
     {
       "id": "de489460-b4b3-484a-9b89-8ffc514907ad",
       "created_at": "2026-12-17T08:28:14.927Z",

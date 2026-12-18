@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-17T12:26:17.585Z",
+  "updated_at": "2026-12-18T02:26:28.376Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1218vol207alterra-labsai47",
+      "title": "12月18日（金）vol.207：Alterra Labs、AIに電子カルテの中で診療の仕事をさせる評価を公表、最も良いモデルでも合格は47%",
+      "url": "https://hiroakikato.substack.com/p/1218vol207alterra-labsai47",
+      "published_date": "2026-12-18",
+      "excerpt": "金曜日です。今日は医療AIの評価の話をしていきます！！\n医療AIの安全性を専門にするAlterra Labsが、AIに電子カルテの中で診療の仕事をさせて採点した結果を公表しました。\n実は6月22日のメルマガで、模擬の電子カルテの中で検査のオーダーから処方まで行うAIが、経験のある医師を上回ったというNatureの論文を書きました。\n今回は、実際の患者の長い記録で同じことをさせるとどうなるかを書きます。\nそれでは、今日のニュースです！！\n◆Introducing ClinicianBench: Evaluating Agents on End-to-End Patient Care in a R…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xuHs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c256db0-4c63-488d-9392-39bcee033456_936x597.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1217vol206neko-health2",
       "title": "12月17日（木）vol.206：Neko Health、米国2拠点目をマイアミ近郊のショッピングモールに開設、紹介先は大学の医療グループ",

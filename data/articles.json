@@ -1,6 +1,85 @@
 {
-  "updated_at": "2026-12-17T12:26:17.099Z",
+  "updated_at": "2026-12-18T02:26:27.853Z",
   "articles": [
+    {
+      "id": "6f5a1713-6f22-4cfd-bbc7-39abd4abc4fc",
+      "created_at": "2026-12-18T02:26:27.853Z",
+      "published_date": "2026-12-18",
+      "category": "dx",
+      "featured": false,
+      "title": "エクサウィザーズ、介護業務に特化した生成AI「エクサベース AI for 介護」を提供開始。議事録・介護記録・シフト表・ケアプラン原案など30種類以上のAIエージェントを搭載",
+      "source_name": "エクサウィザーズ",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000536.000030192.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/30192/536/30192-536-7259734175ce5180aea3c0e09f163105-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "エクサウィザーズのグループ会社Exa Enterprise AIが12月18日、介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を始めた。介護現場の業務に合わせたAIエージェントを30種類以上標準で搭載する。",
+        "各種の議事録、日常の介護記録、シフト表、ケアプラン原案などの作成を支え、作った文書はWord・Excel・PowerPoint形式でそのまま出力できる。入力データを学習に使わず、データ処理を国内で完結でき、部署・役割ごとにアクセス権限を設定できる。",
+        "法人向け生成AI「エクサベース AI」は約2,000社・18万人以上が利用している（2026年11月時点）。汎用の生成AIでは介護現場で何に使えばよいかが定まらないという声を受けて開発した。"
+      ],
+      "comment": "法人向けの生成AIを、介護の現場用にあらかじめ作り込んで出したサービスです。自分が注目したのは、汎用のAIでは「何に使えばよいか」が決まらず広がらないという課題に対して、議事録やシフト表、ケアプラン原案などの用途を30種類以上先に用意しているところです。IT担当のいない介護事業所では、この「すぐ使える」形が導入の決め手になると思います。",
+      "company": {
+        "name": "エクサウィザーズ",
+        "listed": "東証グロース",
+        "profile": "東京都港区。2016年2月設立。法人向け生成AIサービス「エクサベース AI」などAIを使ったサービスを手がけ、介護分野ではグループで介護向けのサービスも提供する。",
+        "url": "https://exawizards.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-18T02:26:27.853Z"
+    },
+    {
+      "id": "25f77266-80f8-4cdf-a203-877fa5403eb4",
+      "created_at": "2026-12-18T02:26:27.853Z",
+      "published_date": "2026-12-18",
+      "category": "device",
+      "featured": false,
+      "title": "大林組と藤田学園、鉛を使わない放射線防護ドア「オレドア」を藤田医科大学病院のX線透視室で検証。鉛当量3.0mmPb以上を確認、従来品と同等のコスト",
+      "source_name": "大林組",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000188.000118168.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/118168/188/118168-188-59be0a319df275144fb99eba6348a78d-900x780.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "大林組と藤田学園が共同研究契約を結び、大林組が開発した鉛を使わない放射線防護建具「オレドア」を藤田医科大学病院のX線透視室に実物大で設置し、2026年5月に医療現場での防護性能を検証した。",
+        "親子開き戸と引き戸の2種類で、連続透視の条件を再現して扉全体の漏えい線量を測り、医療施設に必要な防護性能を確認した。9月の第三者機関での試験では、鉛当量が3.0mmPb以上だった。",
+        "放射線診療室の壁は無鉛の遮蔽石こう板が広がる一方、出入口の建具は今も鉛を使うものが一般的。オレドアは製作方法を工夫し、従来の鉛入りの建具と同等のコストで提供できるとしている。"
+      ],
+      "comment": "病院のX線室のドアから鉛をなくす、建設会社と大学病院の共同研究です。自分が注目したのは、壁の無鉛化が進むなかで残っていたドアについて、実際の透視室で性能を確かめ、従来品と同等のコストで出せるとしているところです。病院の建て替えや改修が続くなかで、環境配慮と費用の両方を満たす建材は採用されやすいと思います。",
+      "company": {
+        "name": "大林組",
+        "listed": "東証プライム",
+        "profile": "東京都港区。1936年設立の総合建設会社。",
+        "url": "https://www.obayashi.co.jp/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-18T02:26:27.853Z"
+    },
+    {
+      "id": "4aaf21de-edac-4c16-89c5-9b28581cd30a",
+      "created_at": "2026-12-18T02:26:27.853Z",
+      "published_date": "2026-12-18",
+      "category": "global",
+      "featured": false,
+      "title": "デンマークNovo Nordisk、GLP-1とアミリンの配合注射「Glemway」が米FDAで承認。肥満の成人で68週に平均約23％の体重減",
+      "source_name": "Novo Nordisk",
+      "source_url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS2056187/Novo-Nordisk-Glemway-Pen-Device.jpg?id=OA3137707&p=facebook",
+      "summary": [
+        "Novo Nordiskは12月17日、セマグルチドとカグリリンチドを組み合わせた週1回の注射薬「Glemway」が米食品医薬品局（FDA）の承認を受けたと発表した。GLP-1受容体作動薬とアミリンアナログを組み合わせた肥満治療薬として初めて。",
+        "第3相試験REDEFINE 1（3,417人、68週）では、全員が治療を続けた場合の推定で平均22.7％（プラセボは2.3％）、治療の継続にかかわらない分析で平均20.4％（同2.8％）体重が減った。約4人に1人が30％以上減った。",
+        "身体機能のスコアの改善はプラセボの約2倍（26点対14点）だった。主な副作用は吐き気、便秘、疲労、嘔吐、下痢。食事療法と運動とあわせて使う。"
+      ],
+      "quote": {
+        "text": "Glemway provides a new way for people to lose weight and keep it off while helping them be more physically active in their everyday lives.",
+        "source": "Jamey Millar, Novo Nordisk（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html"
+      },
+      "comment": "GLP-1の次の肥満治療薬として、2つの成分を組み合わせた注射薬が米国で承認されました。自分が注目したのは、体重の減り方に加えて、身体機能の改善を前面に出しているところです。肥満の薬は飲み薬や新しい組み合わせが次々に出ていて、体重以外にどんな価値を示せるかで差をつける段階に入ってきていると思います。",
+      "company": {
+        "name": "Novo Nordisk",
+        "profile": "デンマークの製薬会社。GLP-1受容体作動薬セマグルチドを使った糖尿病・肥満の治療薬などを手がける。",
+        "url": "https://www.novonordisk.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-18T02:26:27.853Z"
+    },
     {
       "id": "63064a06-0e41-4804-9d56-7881d898e7fd",
       "created_at": "2026-12-17T12:26:17.099Z",

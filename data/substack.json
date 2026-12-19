@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-18T12:26:03.496Z",
+  "updated_at": "2026-12-19T02:26:11.137Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1219vol208ellipsis-healthai112cvssalesforce",
+      "title": "12月19日（土）vol.208：Ellipsis Health、患者に電話をかけるAIのケアマネジャーで約112億円を調達、主導したのは顧客のCVSと提携先のSalesforce",
+      "url": "https://hiroakikato.substack.com/p/1219vol208ellipsis-healthai112cvssalesforce",
+      "published_date": "2026-12-19",
+      "excerpt": "土曜日です。今日は患者に電話をかけるAIの話をしていきます！！\n米国のEllipsis Healthが12月17日に、AIのケアマネジャー「Sage」を広げるための資金調達を発表しました。\n12月16日のメルマガで、Rock Healthが今年の成熟度マップに新しく入れた分野として、電話で患者と会話をする音声エージェントが書かれていました。\n今回は、その音声エージェントで伸びている会社について書いていきます。\nそれでは、今日のニュースです！！\n◆Ellipsis Health Raises $70M to Build the AI Clinical Operating System for C…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!lz66!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdad3381-26ba-4c7d-97cc-db0fe40409b2_625x501.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1218vol207alterra-labsai47",
       "title": "12月18日（金）vol.207：Alterra Labs、AIに電子カルテの中で診療の仕事をさせる評価を公表、最も良いモデルでも合格は47%",

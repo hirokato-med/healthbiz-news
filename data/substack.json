@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T12:25:49.922Z",
+  "updated_at": "2026-12-20T02:26:08.298Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1220vol209lancet118",
+      "title": "12月20日（日）vol.209：Lancet、イングランドの国民全員の医療データを1つの研究として解析、希少疾患の人は合わせると国民の18%",
+      "url": "https://hiroakikato.substack.com/p/1220vol209lancet118",
+      "published_date": "2026-12-20",
+      "excerpt": "日曜日です。今日は「国民全員の医療データを解析すると何がわかるのか」という話をしていきます！！\n医学誌のLancetに12月16日、イングランドに住んでいる人の全員をまとめて解析した論文が出ました。\nこのような多くの人の医療データ解析に関しては、9月8日のメルマガで、医療AIの強さは患者をどれだけ長く追えたかで決まるというEric Topol氏の論考を書きました。\n今回は、国民全員のデータをそろえると何が見えてくるのかについて書いていきます。\nそれでは、今日のニュースです！！\n◆Atlas for Health—learning from the nation’s health on the…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!bVE5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f3b96b3-c27d-4012-9abe-e9fca05fd138_825x451.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1219vol208ellipsis-healthai112cvssalesforce",
       "title": "12月19日（土）vol.208：Ellipsis Health、患者に電話をかけるAIのケアマネジャーで約112億円を調達、主導したのは顧客のCVSと提携先のSalesforce",

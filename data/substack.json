@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T12:26:03.914Z",
+  "updated_at": "2026-12-21T02:26:45.907Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1221vol210122123",
+      "title": "12月21日（月）vol.210：今週の注目、12月21日は介護報酬改定の審議報告と介護保険部会の取りまとめ、23日は薬剤師が遠隔で管理する医薬品の販売",
+      "url": "https://hiroakikato.substack.com/p/1221vol210122123",
+      "published_date": "2026-12-21",
+      "excerpt": "月曜日です。今日は「今週の注目」の話をしていきます！！\n自分がやっている「Healthcare Business News」では、毎週、次の週の決算、国の会議、学会やイベントをまとめた「来週の注目」を出しています。\n今週は年内の国の会議がほぼ終わる週で、介護報酬改定の審議報告がまとまるので、医療と介護に近いものを中心に紹介していきます。\nそれでは、今日のニュースです！！\n◆来週の注目｜介護報酬改定の取りまとめと医薬品の制度議論が続く週（Healthcare Business News、2026年12月20日）\nhttps://hirokato-med.github.io/healthbiz-n…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!YeUP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa63188e4-f84c-4724-93f4-8ccc3a88ea1a_1403x668.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1220vol209lancet118",
       "title": "12月20日（日）vol.209：Lancet、イングランドの国民全員の医療データを1つの研究として解析、希少疾患の人は合わせると国民の18%",

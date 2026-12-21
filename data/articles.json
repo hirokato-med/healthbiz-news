@@ -1,6 +1,119 @@
 {
-  "updated_at": "2026-12-20T02:28:43.808Z",
+  "updated_at": "2026-12-21T02:26:45.371Z",
   "articles": [
+    {
+      "id": "3ef899f8-9176-4042-b6c8-7c3a1610b2d3",
+      "created_at": "2026-12-21T02:26:45.371Z",
+      "published_date": "2026-12-21",
+      "category": "dx",
+      "featured": false,
+      "title": "琉球大学病院、Ubieの「ユビーDPCサポーター」で医事課職員とAIが協働。運用2か月で1,200万円以上相当のDPCコードの見直し",
+      "source_name": "Ubie",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000242.000048083.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/48083/242/48083-242-6d598dec3285b197c4506b60bd96cef1-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "沖縄県唯一の特定機能病院である琉球大学病院が、2026年8月からUbieの「ユビーDPCサポーター」を運用している。AIが診療録の記載から根拠とともに見直しの候補を示し、医事課の担当者が一件ずつ確かめてコードを変えるかどうかを判断する。",
+        "運用開始から2か月（2026年8〜9月）で、担当者の判断とAIの提案が一致した見直しの合計は1,200万円以上に相当した。",
+        "DPCコーディングは、数万字に及ぶこともある診療情報を読み解き、3,200を超える診断群分類から最適なコードを選ぶ専門性の高い業務。同院は退院後にあらためて見直す体制も整え、複雑性係数の改善などを経営上の注力事項にしている。"
+      ],
+      "comment": "病院の生成AIの使い道が、文書作成から診療報酬の請求の精度にまで広がってきました。自分が注目したのは、AIがコードを決めるのではなく、根拠付きの候補を出し、医事課の担当者が一件ずつ判断する形にしているところです。提供した医療に見合った報酬を取りこぼさないことは病院経営に直結するので、専門人材の少ない病院ほど、この使い方の効果は大きいと思います。",
+      "company": {
+        "name": "Ubie",
+        "profile": "2017年5月設立。東京都中央区。未上場。症状検索エンジン「ユビー」や医療機関向けの生成AIソリューション「ユビー生成AI」などを提供する。",
+        "url": "https://ubie.life/",
+        "ceo": {
+          "name": "阿部吉倫・久保恒太（共同代表）",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-21T02:26:45.371Z"
+    },
+    {
+      "id": "c113d252-dc6e-46ce-9ba3-9a133c02b131",
+      "created_at": "2026-12-21T02:26:45.371Z",
+      "published_date": "2026-12-21",
+      "category": "dx",
+      "featured": false,
+      "title": "精神科の医療AI「MENTRA」、申請書類を作る「AI書類作成」を刷新。過去のカルテや紹介状を読み取り、自立支援医療の意見書を下書き",
+      "source_name": "MENTRA",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000007.000189676.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/189676/7/189676-7-2aef271fbbbf9c4b66ee3aec5bfb9a4d-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "精神科向けの医療AI「MENTRA」を手がけるMENTRAが、申請書類を作る「AI書類作成」を作り直し、12月15〜17日に新機能を加えた。自立支援医療の意見書では、過去のカルテや紹介状、前回の意見書をAIが読み取って下書きし、医師が確認して確定する。",
+        "各欄を押すと、もとになった資料の名前とページ番号が表示される。記録にない患者のいまの様子は、話して足せる。過去の資料を読み取る機能は、現在はさいたま市・埼玉県の様式の意見書で使える。",
+        "精神科は自立支援医療、精神障害者保健福祉手帳、障害年金など制度と結びついた書類が多く、ある自治体の兼用診断書は記入欄が88項目にのぼる。手帳は2年ごと、自立支援医療の診断書・意見書は原則2年に1度の提出が要る。"
+      ],
+      "comment": "精神科の書類仕事を、過去のカルテや紹介状から下書きするAIです。自分が注目したのは、導入前のカルテも材料にできるようにして、記録が貯まっていない導入直後から使えるようにしたところです。精神科は2年ごとに同じような書類を何度も書くので、根拠のページまで示して医師が確かめられる形なら、診療所でも使いやすいと思います。",
+      "company": {
+        "name": "MENTRA",
+        "profile": "東京都港区。未上場。2026年1月設立。精神科向けの医療AI「MENTRA」を開発し、診察・看護・面談の記録作成や申請書類の作成を支援する。",
+        "url": "https://mentra.jp",
+        "ceo": {
+          "name": "吉田有子",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-21T02:26:45.371Z"
+    },
+    {
+      "id": "ddcc6737-f8b5-4d9d-9480-7b736706e3c9",
+      "created_at": "2026-12-21T02:26:45.371Z",
+      "published_date": "2026-12-21",
+      "category": "device",
+      "featured": false,
+      "title": "医療機器特化のアクセラレーター「MedTech Angels Season 6」、採択8社が決定。呼吸音AI、パーキンソン病の低酸素療法、治験候補選定のLLMなど",
+      "source_name": "プレモパートナー",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000038.000059971.html",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/59971/38/59971-38-95aae95e55010bc6ecd51b55b9c5e3ba-2320x1050.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "summary": [
+        "医療機器開発に特化したインキュベーターのプレモパートナーが運営するアクセラレーションプログラム「MedTech Angels Season 6」の採択8社が決まった。12月17日のキックオフから、専門家の講義やメンタリング、協賛企業とのマッチングで事業化を支援する。",
+        "採択は、二次脳損傷を予測するセンサのANT5、内視鏡トレーニングの医療継承研究所、不眠の治療用アプリのSleeme、治験被験者選定のTirna、性の悩みの在宅ケアのUNISON-CHORD、パーキンソン病向け低酸素吸入装置のHypoxis、呼吸音AIのラミフィア、嚥下障害の植込み型機器のRuten。",
+        "プログラムは2021年に始まり、今回が第6期。ヘルスケア、医療機器、プログラム医療機器（SaMD）の事業化に挑むスタートアップを支援している。"
+      ],
+      "comment": "医療機器に絞ったアクセラレーターの第6期に、8社が選ばれました。自分が注目したのは、治療用アプリや呼吸音AIのようなプログラム医療機器と、植込み型機器や低酸素吸入装置のようなハードの機器が並んでいるところです。医療機器は薬事や保険の道のりが長いので、早い段階から専門家と協賛企業につながれる場は、小さなチームにとって価値が大きいと思います。",
+      "company": {
+        "name": "プレモパートナー",
+        "profile": "東京都中央区。未上場。2019年7月設立。医療機器開発に特化したインキュベーターで、アクセラレーションプログラム「MedTech Angels」を運営する。",
+        "url": "http://www.premopartners.com/",
+        "ceo": {
+          "name": "桜井公美",
+          "bio": ""
+        }
+      },
+      "status": "published",
+      "updated_at": "2026-12-21T02:26:45.371Z"
+    },
+    {
+      "id": "a3160317-0872-400e-a907-1469403e11e4",
+      "created_at": "2026-12-21T02:26:45.371Z",
+      "published_date": "2026-12-21",
+      "category": "global",
+      "featured": false,
+      "title": "米議会、薬剤師が行う診療をMedicareの給付対象にする法案を可決。新型コロナ・インフル・RSV・溶連菌の検査と治療に伴う診療で",
+      "source_name": "American Pharmacists Association",
+      "source_url": "https://www.prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS2056891/CS-3083-ECAPSMain-Street-Pharmacy-Act-Banners_Congress-630x400-Email.jpg?id=OA3139659&p=facebook",
+      "summary": [
+        "米国薬剤師会（APhA）によると、米下院と上院が「Health Care Extenders and Improvement Act（H.R. 11321）」を可決した。法案には、一般的な呼吸器の病気について薬剤師が行う一部の診療を、高齢者向け公的保険Medicareのパート Bの対象にする規定が入っている。",
+        "対象は、新型コロナ、インフルエンザ、RSウイルス、溶連菌の検査と治療に伴う評価・管理の診療で、新患・既存患者向けの5つのCPTコードが含まれる。州法で薬剤師が提供を認められていることなどが条件になる。",
+        "APhAは、トランプ大統領が署名して成立する見込みだとしている。地方や医療の手薄な地域で、高齢者が身近な薬局で診療を受けやすくなるとしている。"
+      ],
+      "quote": {
+        "text": "This is a historic day for pharmacists and the seniors we serve. After decades of fighting for Medicare recognition and payment, we have achieved a breakthrough that will help bring essential health care services closer to America's seniors.",
+        "source": "Michael D. Hogue, APhA（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html"
+      },
+      "comment": "米国で、薬剤師が行う呼吸器の感染症の検査・治療に伴う診療に、公的保険の支払いが付く見通しになりました。自分が注目したのは、対象を新型コロナ、インフル、RSウイルス、溶連菌に絞り、診療のコードまで決めているところです。薬局が地域の最初の受診先になれるかは日本でも議論があり、どこまでを薬剤師の仕事として報酬で認めるかの一つの例になると思います。",
+      "company": {
+        "name": "American Pharmacists Association（APhA）",
+        "profile": "米国の薬剤師の団体。",
+        "url": "https://www.pharmacist.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-21T02:26:45.371Z"
+    },
     {
       "id": "1b4e9f8d-effd-4872-b558-173429e5e85b",
       "created_at": "2026-12-19T02:26:10.724Z",

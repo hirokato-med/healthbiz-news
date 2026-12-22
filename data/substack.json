@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T12:26:16.962Z",
+  "updated_at": "2026-12-22T02:26:58.004Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1222vol211apple",
+      "title": "12月22日（火）vol.211：Apple、再設計したヘルスケアアプリを配信、「ロンジェビティ」のタブと「ヘルス年齢」が日本語でも使える",
+      "url": "https://hiroakikato.substack.com/p/1222vol211apple",
+      "published_date": "2026-12-22",
+      "excerpt": "火曜日です。今日は「iPhoneのヘルスケアアプリにロンジェビティの機能が入った」という話をしていきます！！\nAppleは12月14日、再設計したヘルスケアアプリの配信を始めました。\nこのヘルスケアアプリに関しては、9月15日のメルマガで、アプリの中で血液検査を買えるようになるという発表を書きました。\n今回は、実際に配信された中身と日本で使える範囲について書いていきます。\nそれでは、今日のニュースです！！\n◆The redesigned Apple Health app is now available（Apple Newsroom、2026年12月14日）\nhttps://www.apple…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!W5UG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b9a3f91-e3a2-4161-8200-d44a4421b0d8_502x615.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1221vol210122123",
       "title": "12月21日（月）vol.210：今週の注目、12月21日は介護報酬改定の審議報告と介護保険部会の取りまとめ、23日は薬剤師が遠隔で管理する医薬品の販売",

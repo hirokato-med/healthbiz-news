@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T12:26:24.955Z",
+  "updated_at": "2026-12-23T02:27:02.943Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1223vol212jmir20265525",
+      "title": "12月23日（水）vol.212：JMIR、2026年に話題になった論文5本と引用された論文5本を発表、2つの順位に重なりはなく、引用の上位は5本ともレビュー",
+      "url": "https://hiroakikato.substack.com/p/1223vol212jmir20265525",
+      "published_date": "2026-12-23",
+      "excerpt": "水曜日です。今日は「2026年のデジタルヘルスの論文で、何が話題になって何が引用されたのか」という話をしていきます！！\nデジタルヘルスの医学誌を出しているJMIR Publicationsが12月18日、今年の論文の順位を発表しました。\n今回は、順位に入った論文を順番に短く紹介していきます。\nそれでは、今日のニュースです！！\n◆The Most Talked-About and Most Cited Digital Health Research of the Year（JMIR Publications、2026年12月18日）\nhttps://blog.jmir.org/the-most-…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!PIAs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24d6abe6-3567-4820-a50c-963d9ff889a1_1200x630.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1222vol211apple",
       "title": "12月22日（火）vol.211：Apple、再設計したヘルスケアアプリを配信、「ロンジェビティ」のタブと「ヘルス年齢」が日本語でも使える",

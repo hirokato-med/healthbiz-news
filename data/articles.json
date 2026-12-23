@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T08:26:38.876Z",
+  "updated_at": "2026-12-23T12:26:37.925Z",
   "articles": [
+    {
+      "id": "d8dd90c7-3372-4311-8f77-ba8b4fbef5b6",
+      "created_at": "2026-12-23T12:26:37.925Z",
+      "published_date": "2026-12-23",
+      "category": "global",
+      "featured": false,
+      "title": "米Viatris、術後などの急性疼痛向けの飲み薬「KLADGLO」がFDA承認。NSAIDのメロキシカムを1日2回の新製剤にし、オピオイドの使用を減らす",
+      "source_name": "Viatris",
+      "source_url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS627787/Viatris-OUS-Logo.jpg?id=OA3142550&p=facebook",
+      "summary": [
+        "米Viatrisは、中等度から重度の急性疼痛（術後の痛みを含む）の成人向けの飲み薬「KLADGLO」が米食品医薬品局（FDA）の承認を受けたと発表した。非ステロイド性抗炎症薬（NSAID）のメロキシカムを1日2回飲む新しい製剤にしたもので、吸収が速く、早くから痛みを和らげ、オピオイドの使用を減らすとしている。",
+        "外反母趾の手術（410人）とヘルニアの手術（579人）の後の痛みを対象にした2つの第3相試験で、投与後48時間の痛みの改善はいずれもプラセボを統計的に有意に上回った。",
+        "同社によると、米国では毎年8,000万人を超える人が処方の痛み止めを必要とし、オピオイドがよく使われている。"
+      ],
+      "quote": {
+        "text": "The approval of KLADGLO underscores our commitment to bringing meaningful new treatments to patients with moderate-to-severe acute pain and marks an important milestone in advancing our strategy to fuel our innovative medicines portfolio.",
+        "source": "Scott A. Smith, CEO, Viatris（PR Newswire）",
+        "url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html"
+      },
+      "comment": "昔からある痛み止めの成分を、飲み方を変えた新しい製剤として承認を取りました。自分が注目したのは、新しい成分ではなく既存の薬の剤形の工夫で、「オピオイドを減らせる」という米国で需要の大きい価値を前面に出しているところです。ジェネリック大手が、こうした改良型の薬で新薬の売上を積み上げようとしている例だと思います。",
+      "company": {
+        "name": "Viatris",
+        "listed": "Nasdaq（VTRS）",
+        "profile": "米国の製薬会社。",
+        "url": null
+      },
+      "status": "published",
+      "updated_at": "2026-12-23T12:26:37.925Z"
+    },
     {
       "id": "6ee251c8-8b78-42ac-a19b-42de8728059c",
       "created_at": "2026-12-23T08:26:38.876Z",

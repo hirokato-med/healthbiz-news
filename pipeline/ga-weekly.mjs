@@ -558,7 +558,9 @@ function parseArgs(argv) {
 /** 環境変数を読む。足りなければ日本語で理由を返して終了コード 2 */
 export async function loadConfig(env = process.env) {
   const problems = [];
-  let propertyId = (env.GA_PROPERTY_ID ?? '').trim().replace(/^properties\//, '');
+  // Healthcare Business News（Web 版・測定 ID G-PYC7DZRBKW）の GA4 プロパティ。環境変数があればそちらを優先
+  const DEFAULT_PROPERTY_ID = '560125591';
+  let propertyId = (env.GA_PROPERTY_ID || DEFAULT_PROPERTY_ID).trim().replace(/^properties\//, '');
   if (!propertyId) problems.push('GA_PROPERTY_ID（GA4 の数字のプロパティ ID）が設定されていません。');
   else if (!/^\d+$/.test(propertyId)) problems.push(`GA_PROPERTY_ID は数字だけです（今の値: ${propertyId}）。「G-」で始まる測定 ID ではなく、「管理」→「プロパティの詳細」の「プロパティ ID」を入れてください。`);
 

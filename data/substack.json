@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T12:26:38.373Z",
+  "updated_at": "2026-12-24T02:27:12.328Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1224vol213kaiser25000ai2ai",
+      "title": "12月24日（木）vol.213：Kaiserの看護師2万5000人がAIを理由に2日間のストライキ、求めたのは「危ないと判断したAIを使わない権利」",
+      "url": "https://hiroakikato.substack.com/p/1224vol213kaiser25000ai2ai",
+      "published_date": "2026-12-24",
+      "excerpt": "木曜日です。今日は「米国で看護師がAIを理由にストライキをした」という話をしていきます！！\n米国の大きな医療グループのKaiser Permanenteで、看護師の組合が12月21日からストライキをしました。\n日本では医療者のストライキは見られることがないので、ストライキと聞くとびっくりしてしまいます。\nAIと医療者の仕事に関しては、11月9日のメルマガで、医師の仕事のうちAIで置き換えられる割合を専門科ごとに測った論文を書きました。\n今回は、看護師が何を求めて、Kaiserがどう答えたのかについて書いていきます。\nそれでは、今日のニュースです！！\n◆25,000 Kaiser Permane…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!yKRZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a9ab551-92b0-49f3-b11c-ddb5ae1a458f_730x526.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1223vol212jmir20265525",
       "title": "12月23日（水）vol.212：JMIR、2026年に話題になった論文5本と引用された論文5本を発表、2つの順位に重なりはなく、引用の上位は5本ともレビュー",

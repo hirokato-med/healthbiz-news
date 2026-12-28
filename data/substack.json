@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-27T12:26:11.677Z",
+  "updated_at": "2026-12-28T02:26:47.201Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1228vol217medcity-news2027aiaiaiai",
+      "title": "12月28日（月）vol.217：MedCity News、2027年の医療AI予測、広がる医療AIはAI議事録・文献検索・電子カルテのAI、止まるのは敗血症の予測と患者向けの緊急度の判断",
+      "url": "https://hiroakikato.substack.com/p/1228vol217medcity-news2027aiaiaiai",
+      "published_date": "2026-12-28",
+      "excerpt": "月曜日です。今日は「2027年、医療AIのどれが広がってどれが止まるのか」という話をしていきます！！\n米国の医療メディアのMedCity Newsに、2027年の医療AIを予測する記事が続けて出ました！\n病院のCEOも務めた元外科医の寄稿と、ベンチャーキャピタルの予測です。\n2026年の振り返りに関しては、12月16日のメルマガで、Rock Healthがデジタルヘルスを分野ごとの成熟度で整理したレビューを書きました。\n今回は、2027年の医療AIがどうなるのかについて書いていきます。\nそれでは、今日のニュースです！！\n◆Clinical AI in 2027: What Will Scale…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!8b-z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2650115e-7f30-411b-a591-dd9b53187e24_1000x562.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1227vol2162027dx935604331",
       "title": "12月27日（日）vol.216：厚労省の2027年度予算案、医療DXは935億円、認証電子カルテの普及支援は要求の約604億円から約331億円に",

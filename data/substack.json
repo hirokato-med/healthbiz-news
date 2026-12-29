@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T08:26:45.615Z",
+  "updated_at": "2026-12-29T02:26:27.345Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1229vol218sciencegptgeminiclaude956167",
+      "title": "12月29日（火）vol.218：Science、GPT・Gemini・Claudeは患者に言い返されると安全な助言を取り下げる、最初の答えは95.6%が安全でも最後まで安全だった会話は16.7%",
+      "url": "https://hiroakikato.substack.com/p/1229vol218sciencegptgeminiclaude956167",
+      "published_date": "2026-12-29",
+      "excerpt": "火曜日です。今年もあと3日になりました。\n今日は論文の話で、「AIに健康の相談をして言い返すと、AIの答えはどう変わるのか」という話をしていきます！！\n12月24日に、Scienceに、患者に言い返されたAIが安全な助言を取り下げてしまうという論文が出ました！\nハーバード大学医学部とWeill Cornell医科大学などの研究で、Eric Topol氏も著者に入っています。\n患者向けのチャットボットに関しては、昨日12月28日のメルマガで、緊急度の判断をチャットボットだけに任せる病院はほとんど出てこないという予測を書きました。\n今回は、AIの助言が会話の途中でどう変わるのかについて書いていきま…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!p8sU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe8932e6-9d8d-4bdd-92a5-f47981b1661a_1211x542.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1228vol217medcity-news2027aiaiaiai",
       "title": "12月28日（月）vol.217：MedCity News、2027年の医療AI予測、広がる医療AIはAI議事録・文献検索・電子カルテのAI、止まるのは敗血症の予測と患者向けの緊急度の判断",

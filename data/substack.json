@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T12:26:11.643Z",
+  "updated_at": "2026-12-30T02:26:19.275Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1230vol219vclrvhealth2027aiepic",
+      "title": "12月30日（水）vol.219：米VCのLRVHealthの2027年予測、病院の中をカメラとセンサーで把握する技術に投資が増える、AIの導入は全体の設計が先になりEpicなど大手に有利",
+      "url": "https://hiroakikato.substack.com/p/1230vol219vclrvhealth2027aiepic",
+      "published_date": "2026-12-30",
+      "excerpt": "水曜日です。今日は「医療に投資するベンチャーキャピタルは、2027年に何が起きると見ているのか」という話をしていきます！！\n12月24日に、米国のベンチャーキャピタルのLRVHealthが2027年の医療の予測を出しました！\n病院や保険会社から集めたお金で、医療のスタートアップに投資している会社です。\nLRVHealthの予測に関しては、12月28日のメルマガで、個人のAIエージェントの予測を書きました。\n今回は、そのほかの予測について書いていきます。\nそれでは、今日のニュースです！！\n◆One VC Firm’s 5 Healthcare Predictions for 2027（MedCi…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Cti3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e031806-ea9d-4bc9-af70-1687d4516d01_1026x652.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1229vol218sciencegptgeminiclaude956167",
       "title": "12月29日（火）vol.218：Science、GPT・Gemini・Claudeは患者に言い返されると安全な助言を取り下げる、最初の答えは95.6%が安全でも最後まで安全だった会話は16.7%",

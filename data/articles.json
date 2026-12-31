@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-31T08:26:33.983Z",
+  "updated_at": "2026-12-31T12:26:34.265Z",
   "articles": [
+    {
+      "id": "733805e8-e012-4b0a-887e-536e21850556",
+      "created_at": "2026-12-31T12:26:34.265Z",
+      "published_date": "2026-12-31",
+      "category": "global",
+      "featured": false,
+      "title": "【米国】イーライリリー、肥満症治療薬「ゼップバウンド」を保険を使わず自費で始める人向けに、最初の2か月を各100ドル（約1万5,500円）引き。1〜3月の期間限定",
+      "source_name": "Eli Lilly",
+      "source_url": "https://www.prnewswire.com/news-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions-302976750.html",
+      "image_url": "https://mmx.prnewswire.com/media/MS270365/ELI-LILLY-AND-COMPANY-LOGO.jpg?id=OA3146055&p=facebook",
+      "summary": [
+        "米イーライリリーは12月31日、肥満症治療薬「ゼップバウンド」（チルゼパチド）を保険を使わず自費で支払う患者向けに、2027年1月1日〜3月31日、最初の2か月分の処方それぞれを100ドル（約1万5,500円）引きにすると発表した。",
+        "対象は新規の患者か、自費で3か月以上処方を受けていない患者で、2.5mgと5mgのペン型・バイアルが対象。通常の自費価格は2.5mgが299ドル、5mgが399ドル。自社の直販サイト「LillyDirect」、小売薬局、一部の遠隔医療のプラットフォームでの処方に使え、公的保険の加入者でも自費で払う場合は対象になり得る。",
+        "飲み薬の肥満症治療薬「Foundayo」（オルフォルグリプロン）でも、自費の患者向けに3月31日まで一部の用量を月149ドル・199ドルに下げる割引を続ける。"
+      ],
+      "comment": "新しい年に体重の目標を立てる人に向けて、肥満症治療薬の自費の価格を期間限定で下げる施策です。自分が注目したのは、保険を通さない自費の患者に直販サイトや遠隔医療を通じて薬を届ける流れを、製薬企業自身が値引きで後押ししているところです。医師への相談先として遠隔診療の選択肢も案内していて、薬の売り方そのものが変わりつつあることを示す例だと思います。",
+      "quote": {
+        "text": "If treatment is right for them, our new limited-time offer can make it easier for eligible self-pay patients to start Zepbound.",
+        "source": "Eli Lilly（プレスリリース、Ilya Yuffa氏）",
+        "url": "https://www.prnewswire.com/news-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions-302976750.html"
+      },
+      "company": {
+        "name": "Eli Lilly（イーライリリー）",
+        "listed": "NYSE（LLY）",
+        "profile": "米インディアナ州インディアナポリス。肥満症治療薬「ゼップバウンド」などを手がける製薬企業。",
+        "url": "https://www.lilly.com/"
+      },
+      "status": "published",
+      "updated_at": "2026-12-31T12:26:34.265Z"
+    },
     {
       "id": "2c32e5bf-0937-4047-9cdc-cc0180bf853e",
       "created_at": "2026-12-31T08:26:33.983Z",

@@ -1,6 +1,377 @@
 {
-  "updated_at": "2026-11-30T21:23:52.115Z",
+  "updated_at": "2026-12-31T21:23:32.423Z",
   "issues": [
+    {
+      "id": "monthly-2026-12",
+      "published_date": "2027-01-01",
+      "title": "今月の注目決算｜バイオは一時金先送りで下方修正、調剤は増収",
+      "month": "2026年12月",
+      "note": "12月は10月期決算の企業と、4月期・5月期企業の中間決算が並びました。バイオ・創薬ではシンバイオ製薬やラクオリア創薬など、パートナリングやライセンスの一時金を今期に計上できず業績予想を引き下げる会社が相次ぎ、調剤・ドラッグストアはアインホールディングスが売上高17.4%増、クスリのアオキホールディングスが14.3%増と伸びました。医療・介護サービスでは、シップヘルスケアホールディングスがチャーム・ケア・コーポレーションへのTOBを成立させ、ケア21は施設系介護の稼働率改善で営業利益53.1%増となっています。",
+      "image_url": null,
+      "segments": [
+        {
+          "name": "製薬・OTC",
+          "items": [
+            {
+              "company": "セルソース",
+              "period": "2026年10月期 通期（2025年11月〜2026年10月）",
+              "revenue": "34.4億円",
+              "revenue_change": "-4.4%",
+              "profit": "2.2億円",
+              "profit_change": "+90.9%",
+              "profit_label": null,
+              "note": "幹細胞の加工受託が減り減収、販売費を削って営業増益",
+              "highlight": false,
+              "article_id": "e4452a55-043b-4724-b61a-7f1bb9d3b1d5",
+              "ir_url": "https://www.cellsource.co.jp/ir/news/"
+            }
+          ]
+        },
+        {
+          "name": "バイオ・創薬",
+          "items": [
+            {
+              "company": "シンバイオ製薬",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "9.1億円",
+              "revenue_change": "-76.6%",
+              "profit": "△62.1億円",
+              "profit_change": "赤字拡大",
+              "profit_label": null,
+              "note": "見込んでいたパートナリング収入が今期に計上できず、売上予想を大幅に下方修正",
+              "highlight": true,
+              "article_id": "76ed3cfd-4c4e-4f57-9192-98feb171e8e8",
+              "ir_url": "https://www.symbiopharma.com/ir/"
+            },
+            {
+              "company": "メドレックス",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "2.43億〜3.15億円",
+              "revenue_change": "-36.9〜-18.2%",
+              "profit": "△12.1億〜△11.4億円",
+              "profit_change": "ほぼ横ばい〜赤字縮小",
+              "profit_label": null,
+              "note": "米国でのBondlidoのライセンス契約が12月にずれ込み売上予想を下方修正",
+              "highlight": false,
+              "article_id": "a68285db-7533-487e-844b-b0a1e08c7e5b",
+              "ir_url": "https://www.medrx.co.jp/ir/irnews_back/index.html"
+            },
+            {
+              "company": "Heartseed",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "4.67億円",
+              "revenue_change": "0.0%",
+              "profit": "△17.6億円",
+              "profit_change": "赤字縮小",
+              "profit_label": null,
+              "note": "売上予想は据え置き、営業損失予想を22.1億円から17.6億円に縮小",
+              "highlight": false,
+              "article_id": "30f05bb3-754d-475d-bc20-367cbcd46d60",
+              "ir_url": "https://heartseed.jp/"
+            },
+            {
+              "company": "イノバセル",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "0.16億円",
+              "revenue_change": "-98.4%",
+              "profit": "△30.0億円",
+              "profit_change": "赤字縮小",
+              "profit_label": null,
+              "note": "ICEF15の国内商業化パートナーの選定が長引き、一時金10億円が今期に入らず",
+              "highlight": false,
+              "article_id": "53c613ab-90f0-4296-ab72-6bba04f09c07",
+              "ir_url": "https://innovacell.com/ir/"
+            },
+            {
+              "company": "サンバイオ",
+              "period": "2027年1月期 第3四半期累計（2026年2〜10月）",
+              "revenue": "1.3億円",
+              "revenue_change": "—",
+              "profit": "△27.5億円",
+              "profit_change": "赤字",
+              "profit_label": null,
+              "note": "製品製造関連費用の一部を仕掛品として資産に計上する見込み",
+              "highlight": false,
+              "article_id": "f4443b1b-a631-428b-bde5-f196752a0302",
+              "ir_url": "https://www.sanbio.com/ir/"
+            },
+            {
+              "company": "ラクオリア創薬",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "33.0億円",
+              "revenue_change": "-17.1%",
+              "profit": "△2.83億円",
+              "profit_change": "赤字",
+              "profit_label": null,
+              "note": "3案件の一時金収入が今期に計上できない見込みで予想を下方修正、赤字に",
+              "highlight": false,
+              "article_id": "547e10a0-73d9-4e72-8bb3-375ca79379b9",
+              "ir_url": "https://www.raqualia.com/ja/ir/news.html"
+            },
+            {
+              "company": "ステムリム",
+              "period": "2027年7月期 第1四半期（2026年8〜10月）",
+              "revenue": "—",
+              "revenue_change": "—",
+              "profit": "△4億29百万円",
+              "profit_change": "赤字縮小",
+              "profit_label": null,
+              "note": "事業収益はなく、営業損失は4.29億円と前年同期から縮小",
+              "highlight": false,
+              "article_id": "c34f7223-3020-44e3-bc35-c0163f5b0cea",
+              "ir_url": "https://stemrim.com/investors/ir_library/"
+            }
+          ]
+        },
+        {
+          "name": "医療機器",
+          "items": [
+            {
+              "company": "スリー・ディー・マトリックス",
+              "period": "2027年4月期 中間期（2026年5〜10月）",
+              "revenue": "67.1億円",
+              "revenue_change": "+39.6%",
+              "profit": "12.3億円",
+              "profit_change": "+241.2%",
+              "profit_label": null,
+              "note": "米国の製品販売が75.1%増、消化器内視鏡領域が牽引し営業利益は3.4倍",
+              "highlight": true,
+              "article_id": "81fe1f9b-64c8-47eb-971c-7e368f1d70ea",
+              "ir_url": "https://www.3d-matrix.co.jp/ir/irnews.html"
+            },
+            {
+              "company": "ナガイレーベン",
+              "period": "2027年8月期 第1四半期",
+              "revenue": "31.1億円",
+              "revenue_change": "+6.4%",
+              "profit": "4.66億円",
+              "profit_change": "+13.2%",
+              "profit_label": null,
+              "note": "前年同期の減収減益から増収増益に、通期予想は据え置き",
+              "highlight": false,
+              "article_id": "b4189700-3f36-4638-9a05-a98dda1c0b7b",
+              "ir_url": "https://www.nagaileben.co.jp/"
+            }
+          ]
+        },
+        {
+          "name": "医療DX",
+          "items": [
+            {
+              "company": "イメージワン",
+              "period": "2027年9月期 通期予想の修正",
+              "revenue": "16.4億円",
+              "revenue_change": "0.0%",
+              "profit": "△1.24億円",
+              "profit_change": "赤字",
+              "profit_label": null,
+              "note": "株式取得に伴い、第1四半期に営業外収益と特別利益を計上する見込み",
+              "highlight": false,
+              "article_id": "9559a8fe-210f-4a1d-a75c-76886f4d1ef8",
+              "ir_url": "https://www.imageone.co.jp/ir/news/"
+            },
+            {
+              "company": "カラダノート",
+              "period": "2027年7月期 第1四半期（2026年8〜10月）",
+              "revenue": "3.6億円",
+              "revenue_change": "—",
+              "profit": "0.5億円",
+              "profit_change": "—",
+              "profit_label": null,
+              "note": "住友生命との協業と子会社の寄与で、前年同期の単体実績より増収増益",
+              "highlight": false,
+              "article_id": "3ebd84b4-1441-4e0d-845e-ad5300e9d056",
+              "ir_url": "https://corp.karadanote.jp/ir/"
+            },
+            {
+              "company": "ソフトウェア・サービス",
+              "period": "2026年10月期 通期（2025年11月〜2026年10月）",
+              "revenue": "456.6億円",
+              "revenue_change": "+8.0%",
+              "profit": "81.3億円",
+              "profit_change": "-3.1%",
+              "profit_label": null,
+              "note": "新規導入とリプレイスで増収、受注残高は44.6%増の228.8億円",
+              "highlight": false,
+              "article_id": "b7360340-eac2-4a2e-9dea-0b201df958e9",
+              "ir_url": "https://www.softs.co.jp/ir/news.html"
+            }
+          ]
+        },
+        {
+          "name": "調剤・ドラッグストア",
+          "items": [
+            {
+              "company": "アインホールディングス",
+              "period": "2027年4月期 中間期（2026年5〜10月）",
+              "revenue": "3,520億円",
+              "revenue_change": "+17.4%",
+              "profit": "115億円",
+              "profit_change": "+9.4%",
+              "profit_label": null,
+              "note": "高額医薬品の処方増と処方日数の長期化で処方箋単価が上がり増収増益",
+              "highlight": true,
+              "article_id": "fe724895-4049-4aad-8d52-da9b73ee1003",
+              "ir_url": "https://www.ainj.co.jp/corporate/ir/"
+            },
+            {
+              "company": "クスリのアオキホールディングス",
+              "period": "2027年5月期 中間期",
+              "revenue": "3,198億円",
+              "revenue_change": "+14.3%",
+              "profit": "157億円",
+              "profit_change": "+16.5%",
+              "profit_label": null,
+              "note": "半年でドラッグストア61店を新設し、売上高・利益とも2桁の伸び",
+              "highlight": false,
+              "article_id": "6acf318d-825e-4b9c-8126-b74f19269824",
+              "ir_url": "https://kusuri-aoki-hd.co.jp/news/?news_tab=ir"
+            },
+            {
+              "company": "ファーマライズホールディングス",
+              "period": "2027年5月期 中間期",
+              "revenue": "346億円",
+              "revenue_change": "+3.1%",
+              "profit": "3.58億円",
+              "profit_change": "-10.2%",
+              "profit_label": null,
+              "note": "M&Aで増収も、改定と処方日数の長期化で原価率が上がり営業減益",
+              "highlight": false,
+              "article_id": "081a82f3-a1af-4b32-ab5d-a0ddff69106a",
+              "ir_url": "https://www.pharmarise.com/ir/"
+            }
+          ]
+        },
+        {
+          "name": "医療・介護サービス",
+          "items": [
+            {
+              "company": "シップヘルスケアホールディングス",
+              "period": "2027年3月期 通期予想の修正",
+              "revenue": "7,500億円",
+              "revenue_change": "+1.4%",
+              "profit": "260億円",
+              "profit_change": "0.0%",
+              "profit_label": null,
+              "note": "チャーム・ケアへのTOBが成立し子会社化、売上高予想を7,500億円に",
+              "highlight": true,
+              "article_id": "e208fa31-7776-49c6-bfec-778c0949814d",
+              "ir_url": "https://www.shiphd.co.jp/"
+            },
+            {
+              "company": "ケア21",
+              "period": "2026年10月期 通期（2025年11月〜2026年10月）",
+              "revenue": "505.9億円",
+              "revenue_change": "+5.0%",
+              "profit": "12.0億円",
+              "profit_change": "+53.1%",
+              "profit_label": null,
+              "note": "施設系介護の稼働率が改善し、営業利益53.1%増",
+              "highlight": true,
+              "article_id": "a32f02a3-29b5-4a91-977d-12d4abe1e61a",
+              "ir_url": "https://www.care21.co.jp/ir/toushika/"
+            },
+            {
+              "company": "アトラグループ",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "30.0億円",
+              "revenue_change": "0.0%",
+              "profit": "3.00億円",
+              "profit_change": "0.0%",
+              "profit_label": null,
+              "note": "非上場株式の売却益79百万円で純利益予想を上方修正、本業は据え置き",
+              "highlight": false,
+              "article_id": "a12bac25-00e0-49b5-906e-64c0d99e2eb0",
+              "ir_url": "https://www.artra-group.co.jp/"
+            },
+            {
+              "company": "笑美面",
+              "period": "2026年10月期 通期（2025年11月〜2026年10月）",
+              "revenue": "25.6億円",
+              "revenue_change": "+36.7%",
+              "profit": "1.8億円",
+              "profit_change": "+55.9%",
+              "profit_label": null,
+              "note": "老人ホーム紹介の入居成約数が41.7%増、同事業はセグメント黒字に転換",
+              "highlight": false,
+              "article_id": "8f7378f5-0085-4975-9505-f68e16b7e01a",
+              "ir_url": "https://emimen.co.jp/ir/"
+            },
+            {
+              "company": "ユカリア",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "333.0億円",
+              "revenue_change": "+0.8%",
+              "profit": "35.0億円",
+              "profit_change": "+22.1%",
+              "profit_label": null,
+              "note": "売上高は計画どおり、経常利益予想を26.5億円から35.0億円に引き上げ",
+              "highlight": false,
+              "article_id": "94115e34-2534-434f-8d1c-af996264bf3d",
+              "ir_url": "https://eucalia.jp/ir/news/"
+            },
+            {
+              "company": "シルバーライフ",
+              "period": "2027年7月期 第1四半期（2026年8〜10月）",
+              "revenue": "42.6億円",
+              "revenue_change": "—",
+              "profit": "3.3億円",
+              "profit_change": "—",
+              "profit_label": null,
+              "note": "FC加盟店は880店舗、原材料費や人件費の上昇を受け10月に価格改定",
+              "highlight": false,
+              "article_id": "3ff3cfb7-e78d-49dd-998e-af4f04199922",
+              "ir_url": "https://www.silver-life.co.jp/ir/"
+            }
+          ]
+        },
+        {
+          "name": "その他",
+          "items": [
+            {
+              "company": "日本エマージェンシーアシスタンス",
+              "period": "2026年12月期 通期予想の修正",
+              "revenue": "40.0億円",
+              "revenue_change": "0.0%",
+              "profit": "2.60億円",
+              "profit_change": "+30.0%",
+              "profit_label": null,
+              "note": "海外大手損保から受託した医療アシスタンス業務で利益予想を引き上げ",
+              "highlight": false,
+              "article_id": "2aa12a50-3dfe-47f8-9c83-6152eea51753",
+              "ir_url": "https://emergency.co.jp/ir/news/"
+            },
+            {
+              "company": "クラシコ",
+              "period": "2026年10月期 通期（2025年11月〜2026年10月）",
+              "revenue": "30.2億円",
+              "revenue_change": "-17.0%",
+              "profit": "△4.9億円",
+              "profit_change": "赤字",
+              "profit_label": null,
+              "note": "白衣・スクラブは堅調も、患者衣の受注が落ち込み減収・赤字",
+              "highlight": false,
+              "article_id": "f89741bc-0d6f-492a-866a-b083b6a6e9dd",
+              "ir_url": "https://classico.co.jp/ir/"
+            },
+            {
+              "company": "ファーマフーズ",
+              "period": "2027年7月期 第1四半期（2026年8〜10月）",
+              "revenue": "147億円",
+              "revenue_change": "-6.3%",
+              "profit": "△32.3億円",
+              "profit_change": "赤字",
+              "profit_label": null,
+              "note": "通販の減収と広告宣伝費の増加で、BtoC事業の損失が拡大",
+              "highlight": false,
+              "article_id": "39d42df4-ceda-4e59-9c99-a775455246f2",
+              "ir_url": "https://www.pharmafoods.co.jp/ir/"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-31T21:23:32.423Z"
+    },
     {
       "id": "monthly-2026-11",
       "published_date": "2026-12-01",

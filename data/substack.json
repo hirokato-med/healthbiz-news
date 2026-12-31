@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T12:26:04.168Z",
+  "updated_at": "2026-12-31T02:26:10.356Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/1231vol2202026492chatgpt343",
+      "title": "12月31日（木）vol.220：2026年の振り返り、医療費は49.2兆円で過去最大、ChatGPTへの健康相談は週3億件、自分は本を4冊出して大学院生と3児の父になりました",
+      "url": "https://hiroakikato.substack.com/p/1231vol2202026492chatgpt343",
+      "published_date": "2026-12-31",
+      "excerpt": "木曜日です。今日は大晦日なので、「2026年の振り返り」をしていきます！！\n毎年、年末になると「今年は何をやっていたんだっけ？」となるので、自分の記録も兼ねてまとめておきます。\n今日だけいつもとスタイルを変えて、今年の医療の動きと自分の活動を混ぜて書いていきます。\n今日のまとめとQ＆Aと編集後記はお休みです。\n自分は今年は45歳になり、大学院生にもなり、3児（5児）の父にもなりました。笑\nそれでは、2026年の振り返りです！！\n■ 医療AI：患者も医師もAIに聞くようになった1年\n8月にOpenAIがChatGPT Healthを全米に開放して、健康の相談は週3億件にのぼっていました。\n12月…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!1S0-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda39366-3b2c-40f2-9639-0cfd3903568f_2000x2000.jpeg"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/1230vol219vclrvhealth2027aiepic",
       "title": "12月30日（水）vol.219：米VCのLRVHealthの2027年予測、病院の中をカメラとセンサーで把握する技術に投資が増える、AIの導入は全体の設計が先になりEpicなど大手に有利",

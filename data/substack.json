@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T12:26:12.929Z",
+  "updated_at": "2027-01-02T02:26:12.192Z",
   "posts": [
+    {
+      "id": "substack:https://hiroakikato.substack.com/p/12vol222ai26aiai",
+      "title": "1月2日（土）vol.222：米国医科大学協会、医師がAIについて身につける26の能力を公表、AIが支えた判断でも責任は医師、初心者は「AIに聞く前に自分で考える」",
+      "url": "https://hiroakikato.substack.com/p/12vol222ai26aiai",
+      "published_date": "2027-01-02",
+      "excerpt": "土曜日です。今日は「AIの時代に、医師は何ができる必要があるのか」という話をしていきます！！\n昨日の元旦は特別編で、2027年の10大予測を書きました。\nまだ見ていない方は、ぜひ見てほしいです！\nhttps://hiroakikato.substack.com/p/202711vol2212027-dx10ai\n今日から通常回に戻ります。\n米国医科大学協会（AAMC）が、医師がAIについて身につける能力をまとめた報告書を出しました！\n12月30日には、AAMCの医学教育の責任者が、その考え方をSTATに寄稿しています。\n医師の教育とAIに関しては、12月4日のメルマガで、医師国家試験の見直しの…",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!m5md!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fb197ed-84d9-4dc9-8a31-6a2ae53c0e33_786x482.png"
+    },
     {
       "id": "substack:https://hiroakikato.substack.com/p/202711vol2212027-dx10ai",
       "title": "2027年1月1日（金・祝）vol.221：【新年特別編】加藤浩晃の2027年 医療DX・デジタルヘルス10大予測、医療のファーストタッチはAIになる、自分の今年のテーマは「特色」",
